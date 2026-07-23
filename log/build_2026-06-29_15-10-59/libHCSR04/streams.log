@@ -1,0 +1,44 @@
+[0.101s] Invoking command in '/home/pitest2/ros2_ws/build/libHCSR04': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/libHCSR04 -- -j4 -l4
+[0.248s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.161s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.419s] WARNING: Package name "libHCSR04" does not follow the naming conventions. It should start with a lower case letter and only contain lower case letters, digits, underscores, and dashes.
+[1.550s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.551s] -- Configured cppcheck include dirs: /home/pitest2/ros2_ws/src/HCSR04-ros2-wrapper/libHCSR04/include
+[1.551s] -- Configured cppcheck exclude dirs and/or files: 
+[1.557s] -- Added test 'lint_cmake' to check CMake code style
+[1.566s] -- Added test 'uncrustify' to check C / C++ code style
+[1.567s] -- Configured uncrustify additional arguments: 
+[1.570s] -- Added test 'xmllint' to check XML markup files
+[1.581s] -- Configuring done
+[1.652s] -- Generating done
+[1.666s] -- Build files have been written to: /home/pitest2/ros2_ws/build/libHCSR04
+[1.756s] [35m[1mConsolidate compiler generated dependencies of target libHCSR04[0m
+[1.815s] [ 50%] [32m[1mLinking CXX static library liblibHCSR04.a[0m
+[1.975s] [100%] Built target libHCSR04
+[2.024s] Invoked command in '/home/pitest2/ros2_ws/build/libHCSR04' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/libHCSR04 -- -j4 -l4
+[2.059s] Invoking command in '/home/pitest2/ros2_ws/build/libHCSR04': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pitest2/ros2_ws/build/libHCSR04
+[2.094s] -- Install configuration: ""
+[2.096s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/environment/library_path.sh
+[2.099s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/environment/library_path.dsv
+[2.101s] -- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/include/libHCSR04
+[2.102s] -- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/include/libHCSR04/libHCSR04.h
+[2.102s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/lib/liblibHCSR04.a
+[2.103s] -- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/share/ament_index/resource_index/package_run_dependencies/libHCSR04
+[2.103s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/ament_index/resource_index/parent_prefix_path/libHCSR04
+[2.104s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/environment/ament_prefix_path.sh
+[2.105s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/environment/ament_prefix_path.dsv
+[2.107s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/environment/path.sh
+[2.113s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/environment/path.dsv
+[2.115s] -- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/local_setup.bash
+[2.115s] -- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/local_setup.sh
+[2.117s] -- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/local_setup.zsh
+[2.119s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/local_setup.dsv
+[2.122s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/package.dsv
+[2.124s] -- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/share/ament_index/resource_index/packages/libHCSR04
+[2.126s] -- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/cmake/libHCSR04Export.cmake
+[2.128s] -- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/cmake/libHCSR04Export-noconfig.cmake
+[2.129s] -- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/cmake/ament_cmake_export_targets-extras.cmake
+[2.129s] -- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/cmake/libHCSR04Config.cmake
+[2.130s] -- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/cmake/libHCSR04Config-version.cmake
+[2.130s] -- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/package.xml
+[2.131s] Invoked command in '/home/pitest2/ros2_ws/build/libHCSR04' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pitest2/ros2_ws/build/libHCSR04

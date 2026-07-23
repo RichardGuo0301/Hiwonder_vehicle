@@ -1,0 +1,6 @@
+Invoking command in '/home/pitest2/ros2_ws/build/mecanum_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/pitest2/ros2_ws/src/mecanum_controller -DCMAKE_INSTALL_PREFIX=/home/pitest2/ros2_ws/install/mecanum_controller
+Invoked command in '/home/pitest2/ros2_ws/build/mecanum_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/pitest2/ros2_ws/src/mecanum_controller -DCMAKE_INSTALL_PREFIX=/home/pitest2/ros2_ws/install/mecanum_controller
+Invoking command in '/home/pitest2/ros2_ws/build/mecanum_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/mecanum_controller -- -j4 -l4
+Invoked command in '/home/pitest2/ros2_ws/build/mecanum_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/mecanum_controller -- -j4 -l4
+Invoking command in '/home/pitest2/ros2_ws/build/mecanum_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pitest2/ros2_ws/build/mecanum_controller
+Invoked command in '/home/pitest2/ros2_ws/build/mecanum_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pitest2/ros2_ws/build/mecanum_controller

@@ -1,0 +1,71 @@
+[0.135s] Invoking command in '/home/pitest2/ros2_ws/build/mecanum_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/mecanum_controller -- -j4 -l4
+[0.305s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.516s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[1.832s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.861s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.926s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.999s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.130s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.732s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.759s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[3.053s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[3.533s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[3.636s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[3.747s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[3.913s] -- Found tf2_geometry_msgs: 0.25.20 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[3.942s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[3.950s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[4.595s] -- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)
+[4.822s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[5.343s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[5.345s] -- Configured cppcheck include dirs: 
+[5.347s] -- Configured cppcheck exclude dirs and/or files: 
+[5.349s] -- Added test 'flake8' to check Python code syntax and style conventions
+[5.352s] -- Added test 'lint_cmake' to check CMake code style
+[5.359s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[5.372s] -- Added test 'uncrustify' to check C / C++ code style
+[5.374s] -- Configured uncrustify additional arguments: 
+[5.380s] -- Added test 'xmllint' to check XML markup files
+[5.404s] -- Configuring done
+[5.724s] -- Generating done
+[5.786s] -- Build files have been written to: /home/pitest2/ros2_ws/build/mecanum_controller
+[5.974s] [35m[1mConsolidate compiler generated dependencies of target unified_mecanum_controller[0m
+[5.977s] [35m[1mConsolidate compiler generated dependencies of target mecanum_motor_node[0m
+[5.993s] [35m[1mConsolidate compiler generated dependencies of target wheel_encoder_node[0m
+[6.012s] [35m[1mConsolidate compiler generated dependencies of target distance_cmd_controller[0m
+[6.154s] [ 25%] Built target mecanum_motor_node
+[6.185s] [ 37%] [32m[1mLinking CXX executable unified_mecanum_controller[0m
+[6.200s] [ 62%] Built target wheel_encoder_node
+[6.222s] [ 75%] [32m[1mLinking CXX executable distance_cmd_controller[0m
+[10.070s] [ 87%] Built target distance_cmd_controller
+[10.120s] [100%] Built target unified_mecanum_controller
+[10.169s] Invoked command in '/home/pitest2/ros2_ws/build/mecanum_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/mecanum_controller -- -j4 -l4
+[10.181s] Invoking command in '/home/pitest2/ros2_ws/build/mecanum_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pitest2/ros2_ws/build/mecanum_controller
+[10.233s] -- Install configuration: ""
+[10.234s] -- Installing: /home/pitest2/ros2_ws/install/mecanum_controller/lib/mecanum_controller/unified_mecanum_controller
+[10.264s] -- Set runtime path of "/home/pitest2/ros2_ws/install/mecanum_controller/lib/mecanum_controller/unified_mecanum_controller" to ""
+[10.266s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/lib/mecanum_controller/mecanum_motor_node
+[10.268s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/lib/mecanum_controller/wheel_encoder_node
+[10.289s] -- Installing: /home/pitest2/ros2_ws/install/mecanum_controller/lib/mecanum_controller/distance_cmd_controller
+[10.319s] -- Set runtime path of "/home/pitest2/ros2_ws/install/mecanum_controller/lib/mecanum_controller/distance_cmd_controller" to ""
+[10.320s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/config
+[10.321s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/config/ekf.yaml
+[10.322s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/launch
+[10.323s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/launch/robot.launch.py
+[10.325s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/launch/ekf.launch.py
+[10.326s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/ament_index/resource_index/package_run_dependencies/mecanum_controller
+[10.327s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/ament_index/resource_index/parent_prefix_path/mecanum_controller
+[10.329s] -- Installing: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/environment/ament_prefix_path.sh
+[10.330s] -- Installing: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/environment/ament_prefix_path.dsv
+[10.332s] -- Installing: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/environment/path.sh
+[10.333s] -- Installing: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/environment/path.dsv
+[10.335s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/local_setup.bash
+[10.336s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/local_setup.sh
+[10.338s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/local_setup.zsh
+[10.339s] -- Installing: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/local_setup.dsv
+[10.341s] -- Installing: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/package.dsv
+[10.359s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/ament_index/resource_index/packages/mecanum_controller
+[10.363s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/cmake/mecanum_controllerConfig.cmake
+[10.368s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/cmake/mecanum_controllerConfig-version.cmake
+[10.372s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/package.xml
+[10.377s] Invoked command in '/home/pitest2/ros2_ws/build/mecanum_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pitest2/ros2_ws/build/mecanum_controller

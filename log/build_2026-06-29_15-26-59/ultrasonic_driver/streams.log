@@ -1,0 +1,30 @@
+[0.082s] Invoking command in '/home/pitest2/ros2_ws/build/ultrasonic_driver': CMAKE_PREFIX_PATH=/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/bno08x_driver:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/ultrasonic_driver -- -j4 -l4
+[0.350s] [35m[1mConsolidate compiler generated dependencies of target ultrasonic_driver_node[0m
+[0.456s] [ 50%] [32mBuilding CXX object CMakeFiles/ultrasonic_driver_node.dir/src/ultrasonic_driver_node.cpp.o[0m
+[18.020s] [100%] [32m[1mLinking CXX executable ultrasonic_driver_node[0m
+[18.980s] [100%] Built target ultrasonic_driver_node
+[19.023s] Invoked command in '/home/pitest2/ros2_ws/build/ultrasonic_driver' returned '0': CMAKE_PREFIX_PATH=/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/bno08x_driver:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/ultrasonic_driver -- -j4 -l4
+[19.037s] Invoking command in '/home/pitest2/ros2_ws/build/ultrasonic_driver': CMAKE_PREFIX_PATH=/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/bno08x_driver:/opt/ros/humble /usr/bin/cmake --install /home/pitest2/ros2_ws/build/ultrasonic_driver
+[19.063s] -- Install configuration: ""
+[19.075s] -- Installing: /home/pitest2/ros2_ws/install/ultrasonic_driver/lib/ultrasonic_driver/ultrasonic_driver_node
+[19.078s] -- Set runtime path of "/home/pitest2/ros2_ws/install/ultrasonic_driver/lib/ultrasonic_driver/ultrasonic_driver_node" to ""
+[19.079s] -- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/launch
+[19.080s] -- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/launch/ultrasonic.launch.py
+[19.081s] -- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/params
+[19.082s] -- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/params/config.yaml
+[19.083s] -- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ament_index/resource_index/package_run_dependencies/ultrasonic_driver
+[19.083s] -- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ament_index/resource_index/parent_prefix_path/ultrasonic_driver
+[19.085s] -- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/environment/ament_prefix_path.sh
+[19.085s] -- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/environment/ament_prefix_path.dsv
+[19.086s] -- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/environment/path.sh
+[19.087s] -- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/environment/path.dsv
+[19.087s] -- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/local_setup.bash
+[19.088s] -- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/local_setup.sh
+[19.089s] -- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/local_setup.zsh
+[19.089s] -- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/local_setup.dsv
+[19.090s] -- Installing: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/package.dsv
+[19.092s] -- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ament_index/resource_index/packages/ultrasonic_driver
+[19.094s] -- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/cmake/ultrasonic_driverConfig.cmake
+[19.097s] -- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/cmake/ultrasonic_driverConfig-version.cmake
+[19.097s] -- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/package.xml
+[19.098s] Invoked command in '/home/pitest2/ros2_ws/build/ultrasonic_driver' returned '0': CMAKE_PREFIX_PATH=/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/bno08x_driver:/opt/ros/humble /usr/bin/cmake --install /home/pitest2/ros2_ws/build/ultrasonic_driver

@@ -1,0 +1,31 @@
+[0.114s] Invoking command in '/home/pitest2/ros2_ws/build/mecanum_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/mecanum_controller -- -j4 -l4
+[0.482s] [ 33%] Built target mecanum_motor_node
+[0.521s] [ 83%] Built target unified_mecanum_controller
+[0.524s] [100%] Built target wheel_encoder_node
+[0.585s] Invoked command in '/home/pitest2/ros2_ws/build/mecanum_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/mecanum_controller -- -j4 -l4
+[0.605s] Invoking command in '/home/pitest2/ros2_ws/build/mecanum_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pitest2/ros2_ws/build/mecanum_controller
+[0.677s] -- Install configuration: ""
+[0.689s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/lib/mecanum_controller/unified_mecanum_controller
+[0.691s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/lib/mecanum_controller/mecanum_motor_node
+[0.691s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/lib/mecanum_controller/wheel_encoder_node
+[0.692s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/config
+[0.692s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/config/ekf.yaml
+[0.693s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/launch
+[0.700s] -- Installing: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/launch/robot.launch.py
+[0.701s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/launch/ekf.launch.py
+[0.702s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/ament_index/resource_index/package_run_dependencies/mecanum_controller
+[0.704s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/ament_index/resource_index/parent_prefix_path/mecanum_controller
+[0.705s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/environment/ament_prefix_path.sh
+[0.705s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/environment/ament_prefix_path.dsv
+[0.706s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/environment/path.sh
+[0.707s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/environment/path.dsv
+[0.708s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/local_setup.bash
+[0.709s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/local_setup.sh
+[0.710s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/local_setup.zsh
+[0.711s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/local_setup.dsv
+[0.711s] -- Installing: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/package.dsv
+[0.712s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/ament_index/resource_index/packages/mecanum_controller
+[0.712s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/cmake/mecanum_controllerConfig.cmake
+[0.713s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/cmake/mecanum_controllerConfig-version.cmake
+[0.714s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/package.xml
+[0.822s] Invoked command in '/home/pitest2/ros2_ws/build/mecanum_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pitest2/ros2_ws/build/mecanum_controller

@@ -1,0 +1,809 @@
+[0.000000] (-) TimerEvent: {}
+[0.001004] (bno08x_driver) JobQueued: {'identifier': 'bno08x_driver', 'dependencies': OrderedDict()}
+[0.002003] (libHCSR04) JobQueued: {'identifier': 'libHCSR04', 'dependencies': OrderedDict()}
+[0.002131] (mecanum_controller) JobQueued: {'identifier': 'mecanum_controller', 'dependencies': OrderedDict()}
+[0.002231] (ultrasonic_driver) JobQueued: {'identifier': 'ultrasonic_driver', 'dependencies': OrderedDict([('libHCSR04', '/home/pitest2/ros2_ws/install/libHCSR04')])}
+[0.002389] (libHCSR04) JobStarted: {'identifier': 'libHCSR04'}
+[0.047174] (bno08x_driver) JobStarted: {'identifier': 'bno08x_driver'}
+[0.073915] (libHCSR04) JobProgress: {'identifier': 'libHCSR04', 'progress': 'cmake'}
+[0.089353] (libHCSR04) JobProgress: {'identifier': 'libHCSR04', 'progress': 'build'}
+[0.094070] (libHCSR04) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/pitest2/ros2_ws/build/libHCSR04', '--', '-j4', '-l4'], 'cwd': '/home/pitest2/ros2_ws/build/libHCSR04', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'pitest2'), ('SSH_CLIENT', '192.168.0.100 46500 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/pitest2/ros2_ws/install/libHCSR04/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/pitest2'), ('OLDPWD', '/home/pitest2'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/pitest2/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'pitest2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '6'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/pitest2/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('FASTRTPS_DEFAULT_PROFILES_FILE', '/home/pitest2/fastdds_unicast.xml'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/bno08x_driver:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/pitest2/ros2_ws/build/libHCSR04'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.0.100 46500 192.168.0.102 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/bno08x_driver:/opt/ros/humble')]), 'shell': False}
+[0.126174] (-) TimerEvent: {}
+[0.135311] (bno08x_driver) JobProgress: {'identifier': 'bno08x_driver', 'progress': 'cmake'}
+[0.167463] (bno08x_driver) JobProgress: {'identifier': 'bno08x_driver', 'progress': 'build'}
+[0.175995] (bno08x_driver) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/pitest2/ros2_ws/build/bno08x_driver', '--', '-j4', '-l4'], 'cwd': '/home/pitest2/ros2_ws/build/bno08x_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'pitest2'), ('SSH_CLIENT', '192.168.0.100 46500 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/pitest2/ros2_ws/install/libHCSR04/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/pitest2'), ('OLDPWD', '/home/pitest2'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/pitest2/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'pitest2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '6'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/pitest2/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('FASTRTPS_DEFAULT_PROFILES_FILE', '/home/pitest2/fastdds_unicast.xml'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/bno08x_driver:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/pitest2/ros2_ws/build/bno08x_driver'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.0.100 46500 192.168.0.102 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/bno08x_driver:/opt/ros/humble')]), 'shell': False}
+[0.226771] (-) TimerEvent: {}
+[0.327607] (-) TimerEvent: {}
+[0.428797] (-) TimerEvent: {}
+[0.529812] (-) TimerEvent: {}
+[0.631436] (-) TimerEvent: {}
+[0.664874] (libHCSR04) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.704188] (bno08x_driver) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.731729] (-) TimerEvent: {}
+[0.832652] (-) TimerEvent: {}
+[0.933929] (-) TimerEvent: {}
+[1.035633] (-) TimerEvent: {}
+[1.137676] (-) TimerEvent: {}
+[1.239720] (-) TimerEvent: {}
+[1.340915] (-) TimerEvent: {}
+[1.444294] (-) TimerEvent: {}
+[1.536032] (bno08x_driver) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.544470] (-) TimerEvent: {}
+[1.555617] (libHCSR04) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.644651] (-) TimerEvent: {}
+[1.745486] (-) TimerEvent: {}
+[1.803644] (libHCSR04) StderrLine: {'line': b'WARNING: Package name "libHCSR04" does not follow the naming conventions. It should start with a lower case letter and only contain lower case letters, digits, underscores, and dashes.\n'}
+[1.845781] (-) TimerEvent: {}
+[1.892201] (bno08x_driver) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.935866] (bno08x_driver) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.946012] (-) TimerEvent: {}
+[1.989797] (bno08x_driver) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[2.000675] (libHCSR04) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[2.002113] (libHCSR04) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/pitest2/ros2_ws/src/HCSR04-ros2-wrapper/libHCSR04/include\n'}
+[2.003082] (libHCSR04) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[2.007436] (libHCSR04) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.016762] (libHCSR04) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[2.017582] (libHCSR04) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[2.019868] (libHCSR04) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.038965] (libHCSR04) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.046231] (-) TimerEvent: {}
+[2.078530] (bno08x_driver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.120599] (libHCSR04) StdoutLine: {'line': b'-- Generating done\n'}
+[2.133830] (libHCSR04) StdoutLine: {'line': b'-- Build files have been written to: /home/pitest2/ros2_ws/build/libHCSR04\n'}
+[2.146453] (-) TimerEvent: {}
+[2.204117] (bno08x_driver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.246656] (-) TimerEvent: {}
+[2.248203] (libHCSR04) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target libHCSR04\x1b[0m\n'}
+[2.346863] (-) TimerEvent: {}
+[2.378740] (libHCSR04) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX static library liblibHCSR04.a\x1b[0m\n'}
+[2.447062] (-) TimerEvent: {}
+[2.492827] (bno08x_driver) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[2.507734] (bno08x_driver) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[2.535033] (libHCSR04) StdoutLine: {'line': b'[100%] Built target libHCSR04\n'}
+[2.547291] (-) TimerEvent: {}
+[2.577552] (libHCSR04) CommandEnded: {'returncode': 0}
+[2.584679] (libHCSR04) JobProgress: {'identifier': 'libHCSR04', 'progress': 'install'}
+[2.626517] (libHCSR04) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/pitest2/ros2_ws/build/libHCSR04'], 'cwd': '/home/pitest2/ros2_ws/build/libHCSR04', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'pitest2'), ('SSH_CLIENT', '192.168.0.100 46500 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/pitest2/ros2_ws/install/libHCSR04/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/pitest2'), ('OLDPWD', '/home/pitest2'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/pitest2/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'pitest2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '6'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/pitest2/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('FASTRTPS_DEFAULT_PROFILES_FILE', '/home/pitest2/fastdds_unicast.xml'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/bno08x_driver:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/pitest2/ros2_ws/build/libHCSR04'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.0.100 46500 192.168.0.102 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/bno08x_driver:/opt/ros/humble')]), 'shell': False}
+[2.647535] (-) TimerEvent: {}
+[2.657473] (libHCSR04) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[2.658373] (libHCSR04) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/environment/library_path.sh\n'}
+[2.659731] (libHCSR04) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/environment/library_path.dsv\n'}
+[2.661291] (libHCSR04) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/include/libHCSR04\n'}
+[2.663248] (libHCSR04) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/include/libHCSR04/libHCSR04.h\n'}
+[2.663950] (libHCSR04) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/libHCSR04/lib/liblibHCSR04.a\n'}
+[2.666094] (libHCSR04) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/share/ament_index/resource_index/package_run_dependencies/libHCSR04\n'}
+[2.667017] (libHCSR04) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/share/ament_index/resource_index/parent_prefix_path/libHCSR04\n'}
+[2.667738] (libHCSR04) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/environment/ament_prefix_path.sh\n'}
+[2.668349] (libHCSR04) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/environment/ament_prefix_path.dsv\n'}
+[2.670007] (libHCSR04) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/environment/path.sh\n'}
+[2.670924] (libHCSR04) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/environment/path.dsv\n'}
+[2.671907] (libHCSR04) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/local_setup.bash\n'}
+[2.672717] (libHCSR04) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/local_setup.sh\n'}
+[2.673268] (libHCSR04) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/local_setup.zsh\n'}
+[2.673704] (libHCSR04) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/local_setup.dsv\n'}
+[2.674422] (libHCSR04) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/package.dsv\n'}
+[2.675578] (libHCSR04) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/share/ament_index/resource_index/packages/libHCSR04\n'}
+[2.677375] (libHCSR04) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/cmake/libHCSR04Export.cmake\n'}
+[2.678227] (libHCSR04) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/cmake/libHCSR04Export-noconfig.cmake\n'}
+[2.679031] (libHCSR04) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[2.679753] (libHCSR04) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/cmake/libHCSR04Config.cmake\n'}
+[2.680444] (libHCSR04) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/cmake/libHCSR04Config-version.cmake\n'}
+[2.681494] (libHCSR04) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/package.xml\n'}
+[2.687018] (libHCSR04) CommandEnded: {'returncode': 0}
+[2.696449] (bno08x_driver) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[2.748618] (-) TimerEvent: {}
+[2.831751] (libHCSR04) JobEnded: {'identifier': 'libHCSR04', 'rc': 0}
+[2.837141] (mecanum_controller) JobStarted: {'identifier': 'mecanum_controller'}
+[2.848799] (-) TimerEvent: {}
+[2.868361] (mecanum_controller) JobProgress: {'identifier': 'mecanum_controller', 'progress': 'cmake'}
+[2.879048] (mecanum_controller) JobProgress: {'identifier': 'mecanum_controller', 'progress': 'build'}
+[2.880572] (mecanum_controller) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/pitest2/ros2_ws/build/mecanum_controller', '--', '-j4', '-l4'], 'cwd': '/home/pitest2/ros2_ws/build/mecanum_controller', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'pitest2'), ('SSH_CLIENT', '192.168.0.100 46500 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/pitest2/ros2_ws/install/libHCSR04/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/pitest2'), ('OLDPWD', '/home/pitest2'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/pitest2/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'pitest2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '6'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/pitest2/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('FASTRTPS_DEFAULT_PROFILES_FILE', '/home/pitest2/fastdds_unicast.xml'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/bno08x_driver:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/pitest2/ros2_ws/build/mecanum_controller'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.0.100 46500 192.168.0.102 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/bno08x_driver:/opt/ros/humble')]), 'shell': False}
+[2.949042] (-) TimerEvent: {}
+[3.049908] (-) TimerEvent: {}
+[3.096367] (bno08x_driver) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[3.128042] (mecanum_controller) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[3.150089] (-) TimerEvent: {}
+[3.251236] (-) TimerEvent: {}
+[3.281176] (bno08x_driver) StdoutLine: {'line': b'-- Found ament_cmake_gmock: 1.3.14 (/opt/ros/humble/share/ament_cmake_gmock/cmake)\n'}
+[3.290033] (bno08x_driver) StdoutLine: {'line': b'-- Found ament_cmake_gtest: 1.3.14 (/opt/ros/humble/share/ament_cmake_gtest/cmake)\n'}
+[3.301294] (bno08x_driver) StdoutLine: {'line': b"-- Found gmock sources under '/opt/ros/humble/src/gmock_vendor': C++ tests using 'Google Mock' will be built\n"}
+[3.312675] (bno08x_driver) StdoutLine: {'line': b"-- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built\n"}
+[3.351487] (-) TimerEvent: {}
+[3.452629] (-) TimerEvent: {}
+[3.554030] (-) TimerEvent: {}
+[3.655340] (-) TimerEvent: {}
+[3.663611] (bno08x_driver) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.755644] (-) TimerEvent: {}
+[3.813286] (mecanum_controller) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[3.855800] (-) TimerEvent: {}
+[3.865970] (bno08x_driver) StdoutLine: {'line': b'-- Generating done\n'}
+[3.902098] (bno08x_driver) StdoutLine: {'line': b'-- Build files have been written to: /home/pitest2/ros2_ws/build/bno08x_driver\n'}
+[3.955999] (-) TimerEvent: {}
+[4.022209] (mecanum_controller) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[4.034928] (bno08x_driver) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target sh2_library\x1b[0m\n'}
+[4.036727] (mecanum_controller) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[4.046817] (bno08x_driver) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target gmock_main\x1b[0m\n'}
+[4.050853] (bno08x_driver) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target gmock\x1b[0m\n'}
+[4.058819] (-) TimerEvent: {}
+[4.075840] (mecanum_controller) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[4.131040] (mecanum_controller) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[4.151388] (bno08x_driver) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding C object include/sh2/CMakeFiles/sh2_library.dir/sh2_SensorValue.c.o\x1b[0m\n'}
+[4.159267] (-) TimerEvent: {}
+[4.174194] (bno08x_driver) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object include/sh2/CMakeFiles/sh2_library.dir/sh2.c.o\x1b[0m\n'}
+[4.208381] (mecanum_controller) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.212073] (bno08x_driver) StdoutLine: {'line': b'[ 16%] \x1b[32m\x1b[1mLinking CXX static library libgmock.a\x1b[0m\n'}
+[4.242881] (bno08x_driver) StdoutLine: {'line': b'[ 27%] Built target gmock_main\n'}
+[4.259378] (-) TimerEvent: {}
+[4.285593] (bno08x_driver) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding C object include/sh2/CMakeFiles/sh2_library.dir/sh2_util.c.o\x1b[0m\n'}
+[4.359562] (-) TimerEvent: {}
+[4.366763] (mecanum_controller) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[4.373409] (mecanum_controller) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[4.455964] (mecanum_controller) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[4.459801] (-) TimerEvent: {}
+[4.561585] (-) TimerEvent: {}
+[4.664352] (-) TimerEvent: {}
+[4.702565] (mecanum_controller) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[4.751614] (mecanum_controller) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[4.764560] (-) TimerEvent: {}
+[4.865363] (-) TimerEvent: {}
+[4.966613] (-) TimerEvent: {}
+[4.970507] (mecanum_controller) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[5.052493] (bno08x_driver) StdoutLine: {'line': b'[ 44%] Built target gmock\n'}
+[5.066802] (-) TimerEvent: {}
+[5.090684] (bno08x_driver) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding C object include/sh2/CMakeFiles/sh2_library.dir/shtp.c.o\x1b[0m\n'}
+[5.167006] (-) TimerEvent: {}
+[5.265559] (mecanum_controller) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.25.20 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)\n'}
+[5.268462] (-) TimerEvent: {}
+[5.332389] (mecanum_controller) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[5.342776] (mecanum_controller) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[5.368696] (-) TimerEvent: {}
+[5.398948] (bno08x_driver) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target test_i2c_mock\x1b[0m\n'}
+[5.428737] (bno08x_driver) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target test_watchdog\x1b[0m\n'}
+[5.474539] (-) TimerEvent: {}
+[5.521152] (bno08x_driver) StdoutLine: {'line': b'[ 55%] \x1b[32m\x1b[1mLinking CXX executable test_i2c_mock\x1b[0m\n'}
+[5.524943] (bno08x_driver) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking CXX executable test_watchdog\x1b[0m\n'}
+[5.574839] (-) TimerEvent: {}
+[5.617659] (bno08x_driver) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking C static library libsh2_library.a\x1b[0m\n'}
+[5.675232] (-) TimerEvent: {}
+[5.776208] (-) TimerEvent: {}
+[5.804852] (bno08x_driver) StdoutLine: {'line': b'[ 66%] Built target sh2_library\n'}
+[5.876392] (-) TimerEvent: {}
+[5.882164] (bno08x_driver) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target bno08x_driver\x1b[0m\n'}
+[5.977195] (-) TimerEvent: {}
+[6.079139] (-) TimerEvent: {}
+[6.094824] (mecanum_controller) StdoutLine: {'line': b'-- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[6.179468] (-) TimerEvent: {}
+[6.240993] (mecanum_controller) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[6.279898] (-) TimerEvent: {}
+[6.383486] (-) TimerEvent: {}
+[6.489176] (-) TimerEvent: {}
+[6.575221] (bno08x_driver) StdoutLine: {'line': b'[ 72%] Built target test_watchdog\n'}
+[6.589061] (bno08x_driver) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking CXX executable bno08x_driver\x1b[0m\n'}
+[6.592623] (-) TimerEvent: {}
+[6.616935] (bno08x_driver) StdoutLine: {'line': b'[ 83%] Built target test_i2c_mock\n'}
+[6.692877] (-) TimerEvent: {}
+[6.764641] (mecanum_controller) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[6.766065] (mecanum_controller) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[6.766814] (mecanum_controller) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[6.768340] (mecanum_controller) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[6.772055] (mecanum_controller) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[6.774596] (mecanum_controller) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[6.786405] (mecanum_controller) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[6.787807] (mecanum_controller) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[6.789680] (mecanum_controller) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[6.793130] (-) TimerEvent: {}
+[6.798448] (mecanum_controller) StdoutLine: {'line': b'-- Configuring done\n'}
+[6.893328] (-) TimerEvent: {}
+[6.994093] (-) TimerEvent: {}
+[7.095222] (-) TimerEvent: {}
+[7.196508] (-) TimerEvent: {}
+[7.297463] (-) TimerEvent: {}
+[7.398755] (-) TimerEvent: {}
+[7.487668] (mecanum_controller) StdoutLine: {'line': b'-- Generating done\n'}
+[7.498884] (-) TimerEvent: {}
+[7.536316] (mecanum_controller) StdoutLine: {'line': b'-- Build files have been written to: /home/pitest2/ros2_ws/build/mecanum_controller\n'}
+[7.599323] (-) TimerEvent: {}
+[7.687064] (mecanum_controller) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target mecanum_motor_node\x1b[0m\n'}
+[7.706487] (mecanum_controller) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target wheel_encoder_node\x1b[0m\n'}
+[7.707025] (-) TimerEvent: {}
+[7.740522] (mecanum_controller) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target unified_mecanum_controller\x1b[0m\n'}
+[7.746675] (mecanum_controller) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target distance_cmd_controller\x1b[0m\n'}
+[7.807250] (-) TimerEvent: {}
+[7.883193] (mecanum_controller) StdoutLine: {'line': b'[ 12%] \x1b[32m\x1b[1mLinking CXX executable mecanum_motor_node\x1b[0m\n'}
+[7.907524] (-) TimerEvent: {}
+[7.911024] (mecanum_controller) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/wheel_encoder_node.dir/src/wheel_encoder_publisher.cpp.o\x1b[0m\n'}
+[7.941359] (mecanum_controller) StdoutLine: {'line': b'[ 37%] \x1b[32m\x1b[1mLinking CXX executable distance_cmd_controller\x1b[0m\n'}
+[7.981083] (mecanum_controller) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX executable unified_mecanum_controller\x1b[0m\n'}
+[8.007735] (-) TimerEvent: {}
+[8.108862] (-) TimerEvent: {}
+[8.210057] (-) TimerEvent: {}
+[8.311822] (-) TimerEvent: {}
+[8.412624] (-) TimerEvent: {}
+[8.513593] (-) TimerEvent: {}
+[8.614449] (-) TimerEvent: {}
+[8.715434] (-) TimerEvent: {}
+[8.816385] (-) TimerEvent: {}
+[8.918857] (-) TimerEvent: {}
+[9.020471] (-) TimerEvent: {}
+[9.123141] (-) TimerEvent: {}
+[9.225453] (-) TimerEvent: {}
+[9.229539] (bno08x_driver) StdoutLine: {'line': b'[100%] Built target bno08x_driver\n'}
+[9.325814] (-) TimerEvent: {}
+[9.429271] (bno08x_driver) CommandEnded: {'returncode': 0}
+[9.438454] (-) TimerEvent: {}
+[9.455071] (bno08x_driver) JobProgress: {'identifier': 'bno08x_driver', 'progress': 'install'}
+[9.457065] (bno08x_driver) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/pitest2/ros2_ws/build/bno08x_driver'], 'cwd': '/home/pitest2/ros2_ws/build/bno08x_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'pitest2'), ('SSH_CLIENT', '192.168.0.100 46500 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/pitest2/ros2_ws/install/libHCSR04/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/pitest2'), ('OLDPWD', '/home/pitest2'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/pitest2/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'pitest2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '6'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/pitest2/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('FASTRTPS_DEFAULT_PROFILES_FILE', '/home/pitest2/fastdds_unicast.xml'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/bno08x_driver:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/pitest2/ros2_ws/build/bno08x_driver'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.0.100 46500 192.168.0.102 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/bno08x_driver:/opt/ros/humble')]), 'shell': False}
+[9.538617] (-) TimerEvent: {}
+[9.552918] (bno08x_driver) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[9.573607] (bno08x_driver) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/lib/bno08x_driver/bno08x_driver\n'}
+[9.638903] (-) TimerEvent: {}
+[9.740191] (-) TimerEvent: {}
+[9.841780] (-) TimerEvent: {}
+[9.919123] (bno08x_driver) StdoutLine: {'line': b'-- Set runtime path of "/home/pitest2/ros2_ws/install/bno08x_driver/lib/bno08x_driver/bno08x_driver" to ""\n'}
+[9.923684] (bno08x_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/config\n'}
+[9.930476] (bno08x_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/config/bno085_i2c.yaml\n'}
+[9.934920] (bno08x_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/launch\n'}
+[9.941206] (bno08x_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/launch/bno085_i2c.launch.py\n'}
+[9.943540] (-) TimerEvent: {}
+[9.949554] (bno08x_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/bno08x_driver/share/ament_index/resource_index/package_run_dependencies/bno08x_driver\n'}
+[9.951097] (bno08x_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/bno08x_driver/share/ament_index/resource_index/parent_prefix_path/bno08x_driver\n'}
+[9.966476] (bno08x_driver) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/environment/ament_prefix_path.sh\n'}
+[9.973831] (bno08x_driver) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/environment/ament_prefix_path.dsv\n'}
+[9.984161] (bno08x_driver) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/environment/path.sh\n'}
+[9.993720] (bno08x_driver) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/environment/path.dsv\n'}
+[10.004781] (bno08x_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/local_setup.bash\n'}
+[10.007139] (bno08x_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/local_setup.sh\n'}
+[10.009251] (bno08x_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/local_setup.zsh\n'}
+[10.011865] (bno08x_driver) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/local_setup.dsv\n'}
+[10.022404] (bno08x_driver) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/package.dsv\n'}
+[10.031789] (bno08x_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/bno08x_driver/share/ament_index/resource_index/packages/bno08x_driver\n'}
+[10.033949] (bno08x_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/cmake/bno08x_driverConfig.cmake\n'}
+[10.035717] (bno08x_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/cmake/bno08x_driverConfig-version.cmake\n'}
+[10.037473] (bno08x_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/package.xml\n'}
+[10.044261] (-) TimerEvent: {}
+[10.059444] (bno08x_driver) CommandEnded: {'returncode': 0}
+[10.144980] (-) TimerEvent: {}
+[10.253140] (-) TimerEvent: {}
+[10.292305] (bno08x_driver) JobEnded: {'identifier': 'bno08x_driver', 'rc': 0}
+[10.300241] (ultrasonic_driver) JobStarted: {'identifier': 'ultrasonic_driver'}
+[10.361875] (-) TimerEvent: {}
+[10.431633] (ultrasonic_driver) JobProgress: {'identifier': 'ultrasonic_driver', 'progress': 'cmake'}
+[10.457712] (ultrasonic_driver) JobProgress: {'identifier': 'ultrasonic_driver', 'progress': 'build'}
+[10.461006] (ultrasonic_driver) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/pitest2/ros2_ws/build/ultrasonic_driver', '--', '-j4', '-l4'], 'cwd': '/home/pitest2/ros2_ws/build/ultrasonic_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'pitest2'), ('SSH_CLIENT', '192.168.0.100 46500 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/pitest2/ros2_ws/install/libHCSR04/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/pitest2'), ('OLDPWD', '/home/pitest2'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/pitest2/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'pitest2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '6'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/pitest2/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('FASTRTPS_DEFAULT_PROFILES_FILE', '/home/pitest2/fastdds_unicast.xml'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/bno08x_driver:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/pitest2/ros2_ws/build/ultrasonic_driver'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.0.100 46500 192.168.0.102 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/bno08x_driver:/opt/ros/humble')]), 'shell': False}
+[10.477763] (-) TimerEvent: {}
+[10.588712] (-) TimerEvent: {}
+[10.690426] (-) TimerEvent: {}
+[10.754499] (ultrasonic_driver) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[10.790593] (-) TimerEvent: {}
+[10.891707] (-) TimerEvent: {}
+[10.993059] (-) TimerEvent: {}
+[11.094224] (-) TimerEvent: {}
+[11.195672] (-) TimerEvent: {}
+[11.297303] (-) TimerEvent: {}
+[11.399225] (-) TimerEvent: {}
+[11.501002] (-) TimerEvent: {}
+[11.601993] (-) TimerEvent: {}
+[11.704843] (-) TimerEvent: {}
+[11.807217] (-) TimerEvent: {}
+[11.906201] (mecanum_controller) StdoutLine: {'line': b'[ 62%] Built target mecanum_motor_node\n'}
+[11.908563] (-) TimerEvent: {}
+[11.956084] (ultrasonic_driver) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[12.008990] (-) TimerEvent: {}
+[12.110935] (-) TimerEvent: {}
+[12.207916] (ultrasonic_driver) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[12.211124] (-) TimerEvent: {}
+[12.228813] (ultrasonic_driver) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[12.276060] (ultrasonic_driver) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[12.311309] (-) TimerEvent: {}
+[12.343184] (ultrasonic_driver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[12.413804] (-) TimerEvent: {}
+[12.449241] (ultrasonic_driver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[12.513962] (-) TimerEvent: {}
+[12.616525] (-) TimerEvent: {}
+[12.700054] (ultrasonic_driver) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[12.709679] (ultrasonic_driver) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[12.716719] (-) TimerEvent: {}
+[12.818346] (-) TimerEvent: {}
+[12.850091] (ultrasonic_driver) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[12.918579] (-) TimerEvent: {}
+[12.960896] (mecanum_controller) StdoutLine: {'line': b'[ 75%] Built target distance_cmd_controller\n'}
+[12.969445] (mecanum_controller) StdoutLine: {'line': b'[ 87%] Built target unified_mecanum_controller\n'}
+[13.018766] (-) TimerEvent: {}
+[13.111710] (ultrasonic_driver) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[13.118937] (-) TimerEvent: {}
+[13.220372] (-) TimerEvent: {}
+[13.241614] (ultrasonic_driver) StdoutLine: {'line': b'-- Found libHCSR04: 0.0.0 (/home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/cmake)\n'}
+[13.256070] (ultrasonic_driver) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[13.320565] (-) TimerEvent: {}
+[13.421370] (-) TimerEvent: {}
+[13.522413] (-) TimerEvent: {}
+[13.622802] (ultrasonic_driver) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[13.623637] (-) TimerEvent: {}
+[13.624323] (ultrasonic_driver) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[13.625516] (ultrasonic_driver) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[13.626979] (ultrasonic_driver) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[13.628970] (ultrasonic_driver) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[13.631189] (ultrasonic_driver) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[13.638098] (ultrasonic_driver) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[13.638866] (ultrasonic_driver) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[13.640282] (ultrasonic_driver) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[13.647038] (ultrasonic_driver) StdoutLine: {'line': b'-- Configuring done\n'}
+[13.723881] (-) TimerEvent: {}
+[13.735364] (ultrasonic_driver) StdoutLine: {'line': b'-- Generating done\n'}
+[13.756830] (ultrasonic_driver) StdoutLine: {'line': b'-- Build files have been written to: /home/pitest2/ros2_ws/build/ultrasonic_driver\n'}
+[13.824068] (-) TimerEvent: {}
+[13.864101] (ultrasonic_driver) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ultrasonic_driver_node\x1b[0m\n'}
+[13.924272] (-) TimerEvent: {}
+[13.965961] (ultrasonic_driver) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/ultrasonic_driver_node.dir/src/ultrasonic_driver_node.cpp.o\x1b[0m\n'}
+[14.024458] (-) TimerEvent: {}
+[14.125287] (-) TimerEvent: {}
+[14.226105] (-) TimerEvent: {}
+[14.327097] (-) TimerEvent: {}
+[14.428249] (-) TimerEvent: {}
+[14.529795] (-) TimerEvent: {}
+[14.631309] (-) TimerEvent: {}
+[14.732687] (-) TimerEvent: {}
+[14.833976] (-) TimerEvent: {}
+[14.935696] (-) TimerEvent: {}
+[15.036866] (-) TimerEvent: {}
+[15.138138] (-) TimerEvent: {}
+[15.239612] (-) TimerEvent: {}
+[15.340948] (-) TimerEvent: {}
+[15.442282] (-) TimerEvent: {}
+[15.544276] (-) TimerEvent: {}
+[15.645523] (-) TimerEvent: {}
+[15.746753] (-) TimerEvent: {}
+[15.848033] (-) TimerEvent: {}
+[15.948951] (-) TimerEvent: {}
+[16.049927] (-) TimerEvent: {}
+[16.150986] (-) TimerEvent: {}
+[16.251910] (-) TimerEvent: {}
+[16.352816] (-) TimerEvent: {}
+[16.453766] (-) TimerEvent: {}
+[16.554908] (-) TimerEvent: {}
+[16.655917] (-) TimerEvent: {}
+[16.757973] (-) TimerEvent: {}
+[16.859836] (-) TimerEvent: {}
+[16.961776] (-) TimerEvent: {}
+[17.063460] (-) TimerEvent: {}
+[17.165380] (-) TimerEvent: {}
+[17.266688] (-) TimerEvent: {}
+[17.367822] (-) TimerEvent: {}
+[17.468787] (-) TimerEvent: {}
+[17.569658] (-) TimerEvent: {}
+[17.671866] (-) TimerEvent: {}
+[17.772778] (-) TimerEvent: {}
+[17.873783] (-) TimerEvent: {}
+[17.974780] (-) TimerEvent: {}
+[18.075704] (-) TimerEvent: {}
+[18.176671] (-) TimerEvent: {}
+[18.277568] (-) TimerEvent: {}
+[18.378476] (-) TimerEvent: {}
+[18.479600] (-) TimerEvent: {}
+[18.580627] (-) TimerEvent: {}
+[18.681514] (-) TimerEvent: {}
+[18.782454] (-) TimerEvent: {}
+[18.883323] (-) TimerEvent: {}
+[18.984313] (-) TimerEvent: {}
+[19.085162] (-) TimerEvent: {}
+[19.186043] (-) TimerEvent: {}
+[19.286977] (-) TimerEvent: {}
+[19.387933] (-) TimerEvent: {}
+[19.488870] (-) TimerEvent: {}
+[19.589784] (-) TimerEvent: {}
+[19.690745] (-) TimerEvent: {}
+[19.792034] (-) TimerEvent: {}
+[19.893888] (-) TimerEvent: {}
+[19.995602] (-) TimerEvent: {}
+[20.097068] (-) TimerEvent: {}
+[20.198441] (-) TimerEvent: {}
+[20.299499] (-) TimerEvent: {}
+[20.401367] (-) TimerEvent: {}
+[20.502832] (-) TimerEvent: {}
+[20.604399] (-) TimerEvent: {}
+[20.705840] (-) TimerEvent: {}
+[20.807539] (-) TimerEvent: {}
+[20.908542] (-) TimerEvent: {}
+[21.009469] (-) TimerEvent: {}
+[21.111126] (-) TimerEvent: {}
+[21.212134] (-) TimerEvent: {}
+[21.313545] (-) TimerEvent: {}
+[21.415144] (-) TimerEvent: {}
+[21.516074] (-) TimerEvent: {}
+[21.617020] (-) TimerEvent: {}
+[21.717994] (-) TimerEvent: {}
+[21.819040] (-) TimerEvent: {}
+[21.919975] (-) TimerEvent: {}
+[22.020998] (-) TimerEvent: {}
+[22.121946] (-) TimerEvent: {}
+[22.222935] (-) TimerEvent: {}
+[22.323955] (-) TimerEvent: {}
+[22.424906] (-) TimerEvent: {}
+[22.525863] (-) TimerEvent: {}
+[22.626862] (-) TimerEvent: {}
+[22.727847] (-) TimerEvent: {}
+[22.828895] (-) TimerEvent: {}
+[22.929860] (-) TimerEvent: {}
+[23.030923] (-) TimerEvent: {}
+[23.131899] (-) TimerEvent: {}
+[23.232849] (-) TimerEvent: {}
+[23.333907] (-) TimerEvent: {}
+[23.435026] (-) TimerEvent: {}
+[23.536082] (-) TimerEvent: {}
+[23.637046] (-) TimerEvent: {}
+[23.738136] (-) TimerEvent: {}
+[23.840551] (-) TimerEvent: {}
+[23.941556] (-) TimerEvent: {}
+[24.043211] (-) TimerEvent: {}
+[24.144221] (-) TimerEvent: {}
+[24.245232] (-) TimerEvent: {}
+[24.346341] (-) TimerEvent: {}
+[24.447321] (-) TimerEvent: {}
+[24.548254] (-) TimerEvent: {}
+[24.649205] (-) TimerEvent: {}
+[24.750154] (-) TimerEvent: {}
+[24.851197] (-) TimerEvent: {}
+[24.952162] (-) TimerEvent: {}
+[25.053097] (-) TimerEvent: {}
+[25.154026] (-) TimerEvent: {}
+[25.255820] (-) TimerEvent: {}
+[25.356747] (-) TimerEvent: {}
+[25.457769] (-) TimerEvent: {}
+[25.558872] (-) TimerEvent: {}
+[25.659873] (-) TimerEvent: {}
+[25.762237] (-) TimerEvent: {}
+[25.863272] (-) TimerEvent: {}
+[25.964216] (-) TimerEvent: {}
+[26.065196] (-) TimerEvent: {}
+[26.166138] (-) TimerEvent: {}
+[26.267141] (-) TimerEvent: {}
+[26.368135] (-) TimerEvent: {}
+[26.469205] (-) TimerEvent: {}
+[26.570134] (-) TimerEvent: {}
+[26.671139] (-) TimerEvent: {}
+[26.772144] (-) TimerEvent: {}
+[26.873078] (-) TimerEvent: {}
+[26.974021] (-) TimerEvent: {}
+[27.075174] (-) TimerEvent: {}
+[27.176361] (-) TimerEvent: {}
+[27.277381] (-) TimerEvent: {}
+[27.378653] (-) TimerEvent: {}
+[27.479915] (-) TimerEvent: {}
+[27.580887] (-) TimerEvent: {}
+[27.681957] (-) TimerEvent: {}
+[27.783007] (-) TimerEvent: {}
+[27.884019] (-) TimerEvent: {}
+[27.985282] (-) TimerEvent: {}
+[28.086588] (-) TimerEvent: {}
+[28.187455] (-) TimerEvent: {}
+[28.288351] (-) TimerEvent: {}
+[28.394411] (-) TimerEvent: {}
+[28.496050] (-) TimerEvent: {}
+[28.597054] (-) TimerEvent: {}
+[28.698013] (-) TimerEvent: {}
+[28.799066] (-) TimerEvent: {}
+[28.900881] (-) TimerEvent: {}
+[29.006567] (-) TimerEvent: {}
+[29.107554] (-) TimerEvent: {}
+[29.208598] (-) TimerEvent: {}
+[29.309735] (-) TimerEvent: {}
+[29.410824] (-) TimerEvent: {}
+[29.511921] (-) TimerEvent: {}
+[29.614501] (-) TimerEvent: {}
+[29.716456] (-) TimerEvent: {}
+[29.818852] (-) TimerEvent: {}
+[29.920541] (-) TimerEvent: {}
+[30.022227] (-) TimerEvent: {}
+[30.124028] (-) TimerEvent: {}
+[30.225958] (-) TimerEvent: {}
+[30.327708] (-) TimerEvent: {}
+[30.429435] (-) TimerEvent: {}
+[30.531253] (-) TimerEvent: {}
+[30.633061] (-) TimerEvent: {}
+[30.734773] (-) TimerEvent: {}
+[30.836661] (-) TimerEvent: {}
+[30.938553] (-) TimerEvent: {}
+[31.040381] (-) TimerEvent: {}
+[31.142192] (-) TimerEvent: {}
+[31.244096] (-) TimerEvent: {}
+[31.345960] (-) TimerEvent: {}
+[31.448838] (-) TimerEvent: {}
+[31.550262] (-) TimerEvent: {}
+[31.652000] (-) TimerEvent: {}
+[31.753692] (-) TimerEvent: {}
+[31.854648] (-) TimerEvent: {}
+[31.956381] (-) TimerEvent: {}
+[32.057978] (-) TimerEvent: {}
+[32.159432] (-) TimerEvent: {}
+[32.261073] (-) TimerEvent: {}
+[32.362462] (-) TimerEvent: {}
+[32.463866] (-) TimerEvent: {}
+[32.565556] (-) TimerEvent: {}
+[32.667274] (-) TimerEvent: {}
+[32.768997] (-) TimerEvent: {}
+[32.870663] (-) TimerEvent: {}
+[32.971653] (-) TimerEvent: {}
+[33.072579] (-) TimerEvent: {}
+[33.173506] (-) TimerEvent: {}
+[33.274460] (-) TimerEvent: {}
+[33.375403] (-) TimerEvent: {}
+[33.476840] (-) TimerEvent: {}
+[33.577919] (-) TimerEvent: {}
+[33.679091] (-) TimerEvent: {}
+[33.780136] (-) TimerEvent: {}
+[33.881056] (-) TimerEvent: {}
+[33.981937] (-) TimerEvent: {}
+[34.083046] (-) TimerEvent: {}
+[34.184033] (-) TimerEvent: {}
+[34.285337] (-) TimerEvent: {}
+[34.386263] (-) TimerEvent: {}
+[34.487791] (-) TimerEvent: {}
+[34.588638] (-) TimerEvent: {}
+[34.689627] (-) TimerEvent: {}
+[34.759627] (ultrasonic_driver) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable ultrasonic_driver_node\x1b[0m\n'}
+[34.789830] (-) TimerEvent: {}
+[34.891413] (-) TimerEvent: {}
+[34.993458] (-) TimerEvent: {}
+[35.095147] (-) TimerEvent: {}
+[35.197335] (-) TimerEvent: {}
+[35.299539] (-) TimerEvent: {}
+[35.400702] (-) TimerEvent: {}
+[35.501857] (-) TimerEvent: {}
+[35.603491] (-) TimerEvent: {}
+[35.705095] (-) TimerEvent: {}
+[35.807842] (-) TimerEvent: {}
+[35.865702] (ultrasonic_driver) StdoutLine: {'line': b'[100%] Built target ultrasonic_driver_node\n'}
+[35.907951] (-) TimerEvent: {}
+[35.911657] (ultrasonic_driver) CommandEnded: {'returncode': 0}
+[35.915890] (ultrasonic_driver) JobProgress: {'identifier': 'ultrasonic_driver', 'progress': 'install'}
+[35.917024] (ultrasonic_driver) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/pitest2/ros2_ws/build/ultrasonic_driver'], 'cwd': '/home/pitest2/ros2_ws/build/ultrasonic_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'pitest2'), ('SSH_CLIENT', '192.168.0.100 46500 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/pitest2/ros2_ws/install/libHCSR04/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/pitest2'), ('OLDPWD', '/home/pitest2'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/pitest2/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'pitest2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '6'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/pitest2/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('FASTRTPS_DEFAULT_PROFILES_FILE', '/home/pitest2/fastdds_unicast.xml'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/bno08x_driver:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/pitest2/ros2_ws/build/ultrasonic_driver'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.0.100 46500 192.168.0.102 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/bno08x_driver:/opt/ros/humble')]), 'shell': False}
+[35.952240] (ultrasonic_driver) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[35.956011] (ultrasonic_driver) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/ultrasonic_driver/lib/ultrasonic_driver/ultrasonic_driver_node\n'}
+[35.969651] (ultrasonic_driver) StdoutLine: {'line': b'-- Set runtime path of "/home/pitest2/ros2_ws/install/ultrasonic_driver/lib/ultrasonic_driver/ultrasonic_driver_node" to ""\n'}
+[35.970525] (ultrasonic_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/launch\n'}
+[35.972007] (ultrasonic_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/launch/ultrasonic.launch.py\n'}
+[35.972842] (ultrasonic_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/params\n'}
+[35.974120] (ultrasonic_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/params/config.yaml\n'}
+[35.975550] (ultrasonic_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ament_index/resource_index/package_run_dependencies/ultrasonic_driver\n'}
+[35.976286] (ultrasonic_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ament_index/resource_index/parent_prefix_path/ultrasonic_driver\n'}
+[35.977380] (ultrasonic_driver) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/environment/ament_prefix_path.sh\n'}
+[35.979823] (ultrasonic_driver) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/environment/ament_prefix_path.dsv\n'}
+[35.982142] (ultrasonic_driver) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/environment/path.sh\n'}
+[35.984444] (ultrasonic_driver) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/environment/path.dsv\n'}
+[35.986870] (ultrasonic_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/local_setup.bash\n'}
+[35.987646] (ultrasonic_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/local_setup.sh\n'}
+[35.988950] (ultrasonic_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/local_setup.zsh\n'}
+[35.990277] (ultrasonic_driver) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/local_setup.dsv\n'}
+[35.994108] (ultrasonic_driver) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/package.dsv\n'}
+[35.997989] (ultrasonic_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ament_index/resource_index/packages/ultrasonic_driver\n'}
+[35.999497] (ultrasonic_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/cmake/ultrasonic_driverConfig.cmake\n'}
+[36.000741] (ultrasonic_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/cmake/ultrasonic_driverConfig-version.cmake\n'}
+[36.002073] (ultrasonic_driver) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/package.xml\n'}
+[36.008174] (-) TimerEvent: {}
+[36.010289] (ultrasonic_driver) CommandEnded: {'returncode': 0}
+[36.097833] (ultrasonic_driver) JobEnded: {'identifier': 'ultrasonic_driver', 'rc': 0}
+[36.108381] (-) TimerEvent: {}
+[36.209165] (-) TimerEvent: {}
+[36.310024] (-) TimerEvent: {}
+[36.410841] (-) TimerEvent: {}
+[36.511677] (-) TimerEvent: {}
+[36.612751] (-) TimerEvent: {}
+[36.713776] (-) TimerEvent: {}
+[36.814904] (-) TimerEvent: {}
+[36.915840] (-) TimerEvent: {}
+[37.016823] (-) TimerEvent: {}
+[37.117626] (-) TimerEvent: {}
+[37.218523] (-) TimerEvent: {}
+[37.319421] (-) TimerEvent: {}
+[37.420215] (-) TimerEvent: {}
+[37.521014] (-) TimerEvent: {}
+[37.621826] (-) TimerEvent: {}
+[37.722635] (-) TimerEvent: {}
+[37.823472] (-) TimerEvent: {}
+[37.924273] (-) TimerEvent: {}
+[38.025079] (-) TimerEvent: {}
+[38.125900] (-) TimerEvent: {}
+[38.226742] (-) TimerEvent: {}
+[38.327613] (-) TimerEvent: {}
+[38.428404] (-) TimerEvent: {}
+[38.529204] (-) TimerEvent: {}
+[38.630017] (-) TimerEvent: {}
+[38.730880] (-) TimerEvent: {}
+[38.831645] (-) TimerEvent: {}
+[38.932456] (-) TimerEvent: {}
+[39.033356] (-) TimerEvent: {}
+[39.134162] (-) TimerEvent: {}
+[39.235015] (-) TimerEvent: {}
+[39.335791] (-) TimerEvent: {}
+[39.436549] (-) TimerEvent: {}
+[39.537365] (-) TimerEvent: {}
+[39.638167] (-) TimerEvent: {}
+[39.738973] (-) TimerEvent: {}
+[39.839734] (-) TimerEvent: {}
+[39.940505] (-) TimerEvent: {}
+[40.041317] (-) TimerEvent: {}
+[40.142124] (-) TimerEvent: {}
+[40.242919] (-) TimerEvent: {}
+[40.343711] (-) TimerEvent: {}
+[40.444505] (-) TimerEvent: {}
+[40.545301] (-) TimerEvent: {}
+[40.646090] (-) TimerEvent: {}
+[40.746952] (-) TimerEvent: {}
+[40.847693] (-) TimerEvent: {}
+[40.948582] (-) TimerEvent: {}
+[41.049353] (-) TimerEvent: {}
+[41.150153] (-) TimerEvent: {}
+[41.250969] (-) TimerEvent: {}
+[41.351727] (-) TimerEvent: {}
+[41.452514] (-) TimerEvent: {}
+[41.553292] (-) TimerEvent: {}
+[41.654154] (-) TimerEvent: {}
+[41.754967] (-) TimerEvent: {}
+[41.855746] (-) TimerEvent: {}
+[41.956536] (-) TimerEvent: {}
+[42.057333] (-) TimerEvent: {}
+[42.158133] (-) TimerEvent: {}
+[42.258964] (-) TimerEvent: {}
+[42.359761] (-) TimerEvent: {}
+[42.460558] (-) TimerEvent: {}
+[42.561372] (-) TimerEvent: {}
+[42.662178] (-) TimerEvent: {}
+[42.762969] (-) TimerEvent: {}
+[42.863761] (-) TimerEvent: {}
+[42.964586] (-) TimerEvent: {}
+[43.065352] (-) TimerEvent: {}
+[43.166153] (-) TimerEvent: {}
+[43.266980] (-) TimerEvent: {}
+[43.367783] (-) TimerEvent: {}
+[43.468549] (-) TimerEvent: {}
+[43.569308] (-) TimerEvent: {}
+[43.670119] (-) TimerEvent: {}
+[43.770946] (-) TimerEvent: {}
+[43.871767] (-) TimerEvent: {}
+[43.972592] (-) TimerEvent: {}
+[44.073385] (-) TimerEvent: {}
+[44.174184] (-) TimerEvent: {}
+[44.274984] (-) TimerEvent: {}
+[44.375823] (-) TimerEvent: {}
+[44.476687] (-) TimerEvent: {}
+[44.577486] (-) TimerEvent: {}
+[44.678351] (-) TimerEvent: {}
+[44.779120] (-) TimerEvent: {}
+[44.879920] (-) TimerEvent: {}
+[44.980667] (-) TimerEvent: {}
+[45.081457] (-) TimerEvent: {}
+[45.182212] (-) TimerEvent: {}
+[45.283029] (-) TimerEvent: {}
+[45.383834] (-) TimerEvent: {}
+[45.484709] (-) TimerEvent: {}
+[45.585533] (-) TimerEvent: {}
+[45.686397] (-) TimerEvent: {}
+[45.787192] (-) TimerEvent: {}
+[45.887999] (-) TimerEvent: {}
+[45.988814] (-) TimerEvent: {}
+[46.089629] (-) TimerEvent: {}
+[46.190452] (-) TimerEvent: {}
+[46.291231] (-) TimerEvent: {}
+[46.392037] (-) TimerEvent: {}
+[46.492843] (-) TimerEvent: {}
+[46.593658] (-) TimerEvent: {}
+[46.694481] (-) TimerEvent: {}
+[46.795230] (-) TimerEvent: {}
+[46.896063] (-) TimerEvent: {}
+[46.996837] (-) TimerEvent: {}
+[47.097648] (-) TimerEvent: {}
+[47.198479] (-) TimerEvent: {}
+[47.299253] (-) TimerEvent: {}
+[47.400024] (-) TimerEvent: {}
+[47.500847] (-) TimerEvent: {}
+[47.601740] (-) TimerEvent: {}
+[47.702631] (-) TimerEvent: {}
+[47.803480] (-) TimerEvent: {}
+[47.904293] (-) TimerEvent: {}
+[48.005102] (-) TimerEvent: {}
+[48.105913] (-) TimerEvent: {}
+[48.206729] (-) TimerEvent: {}
+[48.307566] (-) TimerEvent: {}
+[48.408479] (-) TimerEvent: {}
+[48.509311] (-) TimerEvent: {}
+[48.610117] (-) TimerEvent: {}
+[48.711514] (-) TimerEvent: {}
+[48.812554] (-) TimerEvent: {}
+[48.913525] (-) TimerEvent: {}
+[49.014469] (-) TimerEvent: {}
+[49.115311] (-) TimerEvent: {}
+[49.216112] (-) TimerEvent: {}
+[49.316934] (-) TimerEvent: {}
+[49.417724] (-) TimerEvent: {}
+[49.518492] (-) TimerEvent: {}
+[49.619329] (-) TimerEvent: {}
+[49.720112] (-) TimerEvent: {}
+[49.820912] (-) TimerEvent: {}
+[49.921686] (-) TimerEvent: {}
+[50.022472] (-) TimerEvent: {}
+[50.123306] (-) TimerEvent: {}
+[50.224084] (-) TimerEvent: {}
+[50.324873] (-) TimerEvent: {}
+[50.425655] (-) TimerEvent: {}
+[50.526475] (-) TimerEvent: {}
+[50.627309] (-) TimerEvent: {}
+[50.728070] (-) TimerEvent: {}
+[50.828816] (-) TimerEvent: {}
+[50.929557] (-) TimerEvent: {}
+[51.030433] (-) TimerEvent: {}
+[51.131410] (-) TimerEvent: {}
+[51.232402] (-) TimerEvent: {}
+[51.333271] (-) TimerEvent: {}
+[51.434096] (-) TimerEvent: {}
+[51.535008] (-) TimerEvent: {}
+[51.635954] (-) TimerEvent: {}
+[51.736822] (-) TimerEvent: {}
+[51.837641] (-) TimerEvent: {}
+[51.892502] (mecanum_controller) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable wheel_encoder_node\x1b[0m\n'}
+[51.937850] (-) TimerEvent: {}
+[52.038808] (-) TimerEvent: {}
+[52.139769] (-) TimerEvent: {}
+[52.240750] (-) TimerEvent: {}
+[52.341663] (-) TimerEvent: {}
+[52.442792] (-) TimerEvent: {}
+[52.543755] (-) TimerEvent: {}
+[52.645018] (-) TimerEvent: {}
+[52.746473] (-) TimerEvent: {}
+[52.847692] (-) TimerEvent: {}
+[52.948695] (-) TimerEvent: {}
+[53.049772] (-) TimerEvent: {}
+[53.150785] (-) TimerEvent: {}
+[53.251743] (-) TimerEvent: {}
+[53.352704] (-) TimerEvent: {}
+[53.453603] (-) TimerEvent: {}
+[53.554446] (-) TimerEvent: {}
+[53.655149] (-) TimerEvent: {}
+[53.755925] (-) TimerEvent: {}
+[53.857120] (-) TimerEvent: {}
+[53.958373] (-) TimerEvent: {}
+[54.059122] (-) TimerEvent: {}
+[54.160075] (-) TimerEvent: {}
+[54.261320] (-) TimerEvent: {}
+[54.362357] (-) TimerEvent: {}
+[54.464796] (-) TimerEvent: {}
+[54.466941] (mecanum_controller) StdoutLine: {'line': b'[100%] Built target wheel_encoder_node\n'}
+[54.527694] (mecanum_controller) CommandEnded: {'returncode': 0}
+[54.550478] (mecanum_controller) JobProgress: {'identifier': 'mecanum_controller', 'progress': 'install'}
+[54.550688] (mecanum_controller) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/pitest2/ros2_ws/build/mecanum_controller'], 'cwd': '/home/pitest2/ros2_ws/build/mecanum_controller', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'pitest2'), ('SSH_CLIENT', '192.168.0.100 46500 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/pitest2/ros2_ws/install/libHCSR04/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/pitest2'), ('OLDPWD', '/home/pitest2'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/pitest2/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'pitest2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '6'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/pitest2/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('FASTRTPS_DEFAULT_PROFILES_FILE', '/home/pitest2/fastdds_unicast.xml'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/bno08x_driver:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/pitest2/ros2_ws/build/mecanum_controller'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.0.100 46500 192.168.0.102 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/bno08x_driver:/opt/ros/humble')]), 'shell': False}
+[54.566507] (-) TimerEvent: {}
+[54.588848] (mecanum_controller) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[54.608680] (mecanum_controller) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/mecanum_controller/lib/mecanum_controller/unified_mecanum_controller\n'}
+[54.652748] (mecanum_controller) StdoutLine: {'line': b'-- Set runtime path of "/home/pitest2/ros2_ws/install/mecanum_controller/lib/mecanum_controller/unified_mecanum_controller" to ""\n'}
+[54.661952] (mecanum_controller) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/mecanum_controller/lib/mecanum_controller/mecanum_motor_node\n'}
+[54.666727] (-) TimerEvent: {}
+[54.711425] (mecanum_controller) StdoutLine: {'line': b'-- Set runtime path of "/home/pitest2/ros2_ws/install/mecanum_controller/lib/mecanum_controller/mecanum_motor_node" to ""\n'}
+[54.717914] (mecanum_controller) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/mecanum_controller/lib/mecanum_controller/wheel_encoder_node\n'}
+[54.765572] (mecanum_controller) StdoutLine: {'line': b'-- Set runtime path of "/home/pitest2/ros2_ws/install/mecanum_controller/lib/mecanum_controller/wheel_encoder_node" to ""\n'}
+[54.766997] (-) TimerEvent: {}
+[54.774744] (mecanum_controller) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/mecanum_controller/lib/mecanum_controller/distance_cmd_controller\n'}
+[54.826401] (mecanum_controller) StdoutLine: {'line': b'-- Set runtime path of "/home/pitest2/ros2_ws/install/mecanum_controller/lib/mecanum_controller/distance_cmd_controller" to ""\n'}
+[54.827992] (mecanum_controller) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/config\n'}
+[54.828785] (mecanum_controller) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/config/ekf.yaml\n'}
+[54.830185] (mecanum_controller) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/launch\n'}
+[54.830841] (mecanum_controller) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/launch/robot.launch.py\n'}
+[54.831396] (mecanum_controller) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/launch/ekf.launch.py\n'}
+[54.832187] (mecanum_controller) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/ament_index/resource_index/package_run_dependencies/mecanum_controller\n'}
+[54.832688] (mecanum_controller) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/ament_index/resource_index/parent_prefix_path/mecanum_controller\n'}
+[54.833209] (mecanum_controller) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/environment/ament_prefix_path.sh\n'}
+[54.833824] (mecanum_controller) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/environment/ament_prefix_path.dsv\n'}
+[54.836413] (mecanum_controller) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/environment/path.sh\n'}
+[54.838413] (mecanum_controller) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/environment/path.dsv\n'}
+[54.846681] (mecanum_controller) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/local_setup.bash\n'}
+[54.847454] (mecanum_controller) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/local_setup.sh\n'}
+[54.848001] (mecanum_controller) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/local_setup.zsh\n'}
+[54.848509] (mecanum_controller) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/local_setup.dsv\n'}
+[54.849007] (mecanum_controller) StdoutLine: {'line': b'-- Installing: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/package.dsv\n'}
+[54.851022] (mecanum_controller) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/ament_index/resource_index/packages/mecanum_controller\n'}
+[54.851754] (mecanum_controller) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/cmake/mecanum_controllerConfig.cmake\n'}
+[54.852387] (mecanum_controller) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/cmake/mecanum_controllerConfig-version.cmake\n'}
+[54.853218] (mecanum_controller) StdoutLine: {'line': b'-- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/package.xml\n'}
+[54.856357] (mecanum_controller) CommandEnded: {'returncode': 0}
+[54.867207] (-) TimerEvent: {}
+[54.968961] (-) TimerEvent: {}
+[54.985630] (mecanum_controller) JobEnded: {'identifier': 'mecanum_controller', 'rc': 0}
+[54.989344] (-) EventReactorShutdown: {}

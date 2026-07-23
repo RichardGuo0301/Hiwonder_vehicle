@@ -1,0 +1,7 @@
+[01m[K/home/pitest2/ros2_ws/src/HCSR04-ros2-wrapper/ultrasonic_driver/src/ultrasonic_driver_node.cpp:[m[K In member function ‘[01m[Kvoid UltrasonicHCSR04Wrapper::pingAndPublish(const std::unique_ptr<HCSR04>&, rclcpp::Publisher<sensor_msgs::msg::Range_<std::allocator<void> > >::SharedPtr, const string&, long unsigned int)[m[K’:
+[01m[K/home/pitest2/ros2_ws/src/HCSR04-ros2-wrapper/ultrasonic_driver/src/ultrasonic_driver_node.cpp:100:55:[m[K [01;31m[Kerror: [m[K‘[01m[KULTRASONIC[m[K’ is not a member of ‘[01m[Ksensor_msgs::msg::Range[m[K’ {aka ‘[01m[Ksensor_msgs::msg::Range_<std::allocator<void> >[m[K’}
+  100 |         msg.radiation_type = sensor_msgs::msg::Range::[01;31m[KULTRASONIC[m[K;
+      |                                                       [01;31m[K^~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/ultrasonic_driver_node.dir/build.make:76: CMakeFiles/ultrasonic_driver_node.dir/src/ultrasonic_driver_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/ultrasonic_driver_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

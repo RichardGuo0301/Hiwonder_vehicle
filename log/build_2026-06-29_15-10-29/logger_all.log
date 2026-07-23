@@ -1,0 +1,345 @@
+[0.807s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.808s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffffa033dc00>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffa033d750>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffa033d750>>, mixin_verb=('build',))
+[2.246s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[2.247s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[2.247s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[2.247s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[2.248s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[2.248s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[2.248s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/pitest2/ros2_ws'
+[2.249s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[2.249s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[2.249s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[2.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[2.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[2.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[2.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[2.251s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[2.251s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[2.320s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[2.320s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[2.321s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[2.321s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[2.321s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[2.322s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[2.322s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[2.322s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[2.323s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[2.324s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[2.325s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[2.326s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[2.326s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[2.327s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[2.327s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[2.328s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[2.328s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[2.328s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[2.328s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[2.328s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[2.329s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[2.329s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[2.329s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[2.329s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[2.329s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[2.330s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[2.330s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[2.330s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[2.331s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper) by extensions ['ignore', 'ignore_ament_install']
+[2.331s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper) by extension 'ignore'
+[2.331s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper) by extension 'ignore_ament_install'
+[2.332s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper) by extensions ['colcon_pkg']
+[2.332s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper) by extension 'colcon_pkg'
+[2.332s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper) by extensions ['colcon_meta']
+[2.332s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper) by extension 'colcon_meta'
+[2.332s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper) by extensions ['ros']
+[2.332s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper) by extension 'ros'
+[2.333s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper) by extensions ['cmake', 'python']
+[2.333s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper) by extension 'cmake'
+[2.333s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper) by extension 'python'
+[2.333s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper) by extensions ['python_setup_py']
+[2.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper) by extension 'python_setup_py'
+[2.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper/libHCSR04) by extensions ['ignore', 'ignore_ament_install']
+[2.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper/libHCSR04) by extension 'ignore'
+[2.335s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper/libHCSR04) by extension 'ignore_ament_install'
+[2.335s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper/libHCSR04) by extensions ['colcon_pkg']
+[2.335s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper/libHCSR04) by extension 'colcon_pkg'
+[2.335s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper/libHCSR04) by extensions ['colcon_meta']
+[2.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper/libHCSR04) by extension 'colcon_meta'
+[2.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper/libHCSR04) by extensions ['ros']
+[2.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper/libHCSR04) by extension 'ros'
+[2.350s] DEBUG:colcon.colcon_core.package_identification:Package 'src/HCSR04-ros2-wrapper/libHCSR04' with type 'ros.ament_cmake' and name 'libHCSR04'
+[2.351s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper/ultrasonic_driver) by extensions ['ignore', 'ignore_ament_install']
+[2.352s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper/ultrasonic_driver) by extension 'ignore'
+[2.352s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper/ultrasonic_driver) by extension 'ignore_ament_install'
+[2.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper/ultrasonic_driver) by extensions ['colcon_pkg']
+[2.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper/ultrasonic_driver) by extension 'colcon_pkg'
+[2.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper/ultrasonic_driver) by extensions ['colcon_meta']
+[2.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper/ultrasonic_driver) by extension 'colcon_meta'
+[2.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper/ultrasonic_driver) by extensions ['ros']
+[2.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/HCSR04-ros2-wrapper/ultrasonic_driver) by extension 'ros'
+[2.358s] DEBUG:colcon.colcon_core.package_identification:Package 'src/HCSR04-ros2-wrapper/ultrasonic_driver' with type 'ros.ament_cmake' and name 'ultrasonic_driver'
+[2.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/bno08x-ros2-driver) by extensions ['ignore', 'ignore_ament_install']
+[2.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/bno08x-ros2-driver) by extension 'ignore'
+[2.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/bno08x-ros2-driver) by extension 'ignore_ament_install'
+[2.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/bno08x-ros2-driver) by extensions ['colcon_pkg']
+[2.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/bno08x-ros2-driver) by extension 'colcon_pkg'
+[2.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/bno08x-ros2-driver) by extensions ['colcon_meta']
+[2.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/bno08x-ros2-driver) by extension 'colcon_meta'
+[2.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/bno08x-ros2-driver) by extensions ['ros']
+[2.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/bno08x-ros2-driver) by extension 'ros'
+[2.365s] DEBUG:colcon.colcon_core.package_identification:Package 'src/bno08x-ros2-driver' with type 'ros.ament_cmake' and name 'bno08x_driver'
+[2.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/mecanum_controller) by extensions ['ignore', 'ignore_ament_install']
+[2.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/mecanum_controller) by extension 'ignore'
+[2.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/mecanum_controller) by extension 'ignore_ament_install'
+[2.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/mecanum_controller) by extensions ['colcon_pkg']
+[2.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/mecanum_controller) by extension 'colcon_pkg'
+[2.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/mecanum_controller) by extensions ['colcon_meta']
+[2.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/mecanum_controller) by extension 'colcon_meta'
+[2.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/mecanum_controller) by extensions ['ros']
+[2.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/mecanum_controller) by extension 'ros'
+[2.372s] DEBUG:colcon.colcon_core.package_identification:Package 'src/mecanum_controller' with type 'ros.ament_cmake' and name 'mecanum_controller'
+[2.372s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[2.373s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[2.373s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[2.373s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[2.373s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[2.522s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[2.522s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[2.540s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 4 installed packages in /home/pitest2/ros2_ws/install
+[2.543s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/pitest2/install
+[2.553s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 277 installed packages in /opt/ros/humble
+[2.560s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[2.744s] Level 5:colcon.colcon_core.verb:set package 'bno08x_driver' build argument 'cmake_args' from command line to 'None'
+[2.744s] Level 5:colcon.colcon_core.verb:set package 'bno08x_driver' build argument 'cmake_target' from command line to 'None'
+[2.744s] Level 5:colcon.colcon_core.verb:set package 'bno08x_driver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.745s] Level 5:colcon.colcon_core.verb:set package 'bno08x_driver' build argument 'cmake_clean_cache' from command line to 'False'
+[2.745s] Level 5:colcon.colcon_core.verb:set package 'bno08x_driver' build argument 'cmake_clean_first' from command line to 'False'
+[2.745s] Level 5:colcon.colcon_core.verb:set package 'bno08x_driver' build argument 'cmake_force_configure' from command line to 'False'
+[2.745s] Level 5:colcon.colcon_core.verb:set package 'bno08x_driver' build argument 'ament_cmake_args' from command line to 'None'
+[2.745s] Level 5:colcon.colcon_core.verb:set package 'bno08x_driver' build argument 'catkin_cmake_args' from command line to 'None'
+[2.745s] Level 5:colcon.colcon_core.verb:set package 'bno08x_driver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.746s] DEBUG:colcon.colcon_core.verb:Building package 'bno08x_driver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/pitest2/ros2_ws/build/bno08x_driver', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/pitest2/ros2_ws/install/bno08x_driver', 'merge_install': False, 'path': '/home/pitest2/ros2_ws/src/bno08x-ros2-driver', 'symlink_install': False, 'test_result_base': None}
+[2.747s] Level 5:colcon.colcon_core.verb:set package 'libHCSR04' build argument 'cmake_args' from command line to 'None'
+[2.748s] Level 5:colcon.colcon_core.verb:set package 'libHCSR04' build argument 'cmake_target' from command line to 'None'
+[2.748s] Level 5:colcon.colcon_core.verb:set package 'libHCSR04' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.748s] Level 5:colcon.colcon_core.verb:set package 'libHCSR04' build argument 'cmake_clean_cache' from command line to 'False'
+[2.748s] Level 5:colcon.colcon_core.verb:set package 'libHCSR04' build argument 'cmake_clean_first' from command line to 'False'
+[2.748s] Level 5:colcon.colcon_core.verb:set package 'libHCSR04' build argument 'cmake_force_configure' from command line to 'False'
+[2.749s] Level 5:colcon.colcon_core.verb:set package 'libHCSR04' build argument 'ament_cmake_args' from command line to 'None'
+[2.749s] Level 5:colcon.colcon_core.verb:set package 'libHCSR04' build argument 'catkin_cmake_args' from command line to 'None'
+[2.749s] Level 5:colcon.colcon_core.verb:set package 'libHCSR04' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.749s] DEBUG:colcon.colcon_core.verb:Building package 'libHCSR04' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/pitest2/ros2_ws/build/libHCSR04', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/pitest2/ros2_ws/install/libHCSR04', 'merge_install': False, 'path': '/home/pitest2/ros2_ws/src/HCSR04-ros2-wrapper/libHCSR04', 'symlink_install': False, 'test_result_base': None}
+[2.751s] Level 5:colcon.colcon_core.verb:set package 'mecanum_controller' build argument 'cmake_args' from command line to 'None'
+[2.751s] Level 5:colcon.colcon_core.verb:set package 'mecanum_controller' build argument 'cmake_target' from command line to 'None'
+[2.751s] Level 5:colcon.colcon_core.verb:set package 'mecanum_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.751s] Level 5:colcon.colcon_core.verb:set package 'mecanum_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[2.751s] Level 5:colcon.colcon_core.verb:set package 'mecanum_controller' build argument 'cmake_clean_first' from command line to 'False'
+[2.751s] Level 5:colcon.colcon_core.verb:set package 'mecanum_controller' build argument 'cmake_force_configure' from command line to 'False'
+[2.751s] Level 5:colcon.colcon_core.verb:set package 'mecanum_controller' build argument 'ament_cmake_args' from command line to 'None'
+[2.752s] Level 5:colcon.colcon_core.verb:set package 'mecanum_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[2.752s] Level 5:colcon.colcon_core.verb:set package 'mecanum_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.752s] DEBUG:colcon.colcon_core.verb:Building package 'mecanum_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/pitest2/ros2_ws/build/mecanum_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/pitest2/ros2_ws/install/mecanum_controller', 'merge_install': False, 'path': '/home/pitest2/ros2_ws/src/mecanum_controller', 'symlink_install': False, 'test_result_base': None}
+[2.753s] Level 5:colcon.colcon_core.verb:set package 'ultrasonic_driver' build argument 'cmake_args' from command line to 'None'
+[2.753s] Level 5:colcon.colcon_core.verb:set package 'ultrasonic_driver' build argument 'cmake_target' from command line to 'None'
+[2.754s] Level 5:colcon.colcon_core.verb:set package 'ultrasonic_driver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.754s] Level 5:colcon.colcon_core.verb:set package 'ultrasonic_driver' build argument 'cmake_clean_cache' from command line to 'False'
+[2.754s] Level 5:colcon.colcon_core.verb:set package 'ultrasonic_driver' build argument 'cmake_clean_first' from command line to 'False'
+[2.754s] Level 5:colcon.colcon_core.verb:set package 'ultrasonic_driver' build argument 'cmake_force_configure' from command line to 'False'
+[2.754s] Level 5:colcon.colcon_core.verb:set package 'ultrasonic_driver' build argument 'ament_cmake_args' from command line to 'None'
+[2.754s] Level 5:colcon.colcon_core.verb:set package 'ultrasonic_driver' build argument 'catkin_cmake_args' from command line to 'None'
+[2.754s] Level 5:colcon.colcon_core.verb:set package 'ultrasonic_driver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.755s] DEBUG:colcon.colcon_core.verb:Building package 'ultrasonic_driver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/pitest2/ros2_ws/build/ultrasonic_driver', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/pitest2/ros2_ws/install/ultrasonic_driver', 'merge_install': False, 'path': '/home/pitest2/ros2_ws/src/HCSR04-ros2-wrapper/ultrasonic_driver', 'symlink_install': False, 'test_result_base': None}
+[2.755s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[2.758s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[2.760s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/pitest2/ros2_ws/src/HCSR04-ros2-wrapper/libHCSR04' with build type 'ament_cmake'
+[2.760s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/pitest2/ros2_ws/src/HCSR04-ros2-wrapper/libHCSR04'
+[2.806s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[2.807s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.807s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.839s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/pitest2/ros2_ws/src/bno08x-ros2-driver' with build type 'ament_cmake'
+[2.840s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/pitest2/ros2_ws/src/bno08x-ros2-driver'
+[2.841s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.842s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.867s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/pitest2/ros2_ws/src/mecanum_controller' with build type 'ament_cmake'
+[2.868s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/pitest2/ros2_ws/src/mecanum_controller'
+[2.869s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.869s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.923s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pitest2/ros2_ws/build/libHCSR04': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/libHCSR04 -- -j4 -l4
+[2.979s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pitest2/ros2_ws/build/bno08x_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/bno08x_driver -- -j4 -l4
+[3.002s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pitest2/ros2_ws/build/mecanum_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/mecanum_controller -- -j4 -l4
+[3.987s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pitest2/ros2_ws/build/libHCSR04' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/libHCSR04 -- -j4 -l4
+[4.052s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pitest2/ros2_ws/build/libHCSR04': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pitest2/ros2_ws/build/libHCSR04
+[4.158s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(libHCSR04)
+[4.205s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pitest2/ros2_ws/build/libHCSR04' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pitest2/ros2_ws/build/libHCSR04
+[4.221s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/libHCSR04' for CMake module files
+[4.228s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/libHCSR04' for CMake config files
+[4.231s] Level 1:colcon.colcon_core.shell:create_environment_hook('libHCSR04', 'cmake_prefix_path')
+[4.233s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/hook/cmake_prefix_path.ps1'
+[4.238s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/hook/cmake_prefix_path.dsv'
+[4.243s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/hook/cmake_prefix_path.sh'
+[4.249s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/libHCSR04/lib'
+[4.250s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/libHCSR04/bin'
+[4.251s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/libHCSR04/lib/pkgconfig/libHCSR04.pc'
+[4.252s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/libHCSR04/lib/python3.10/site-packages'
+[4.254s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/libHCSR04/bin'
+[4.256s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/package.ps1'
+[4.262s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/package.dsv'
+[4.267s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/package.sh'
+[4.272s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/package.bash'
+[4.277s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/package.zsh'
+[4.283s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/pitest2/ros2_ws/install/libHCSR04/share/colcon-core/packages/libHCSR04)
+[4.286s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(libHCSR04)
+[4.287s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/libHCSR04' for CMake module files
+[4.290s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/libHCSR04' for CMake config files
+[4.293s] Level 1:colcon.colcon_core.shell:create_environment_hook('libHCSR04', 'cmake_prefix_path')
+[4.294s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/hook/cmake_prefix_path.ps1'
+[4.296s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/hook/cmake_prefix_path.dsv'
+[4.298s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/hook/cmake_prefix_path.sh'
+[4.301s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/libHCSR04/lib'
+[4.302s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/libHCSR04/bin'
+[4.302s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/libHCSR04/lib/pkgconfig/libHCSR04.pc'
+[4.303s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/libHCSR04/lib/python3.10/site-packages'
+[4.304s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/libHCSR04/bin'
+[4.305s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/package.ps1'
+[4.308s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/package.dsv'
+[4.311s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/package.sh'
+[4.313s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/package.bash'
+[4.316s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/package.zsh'
+[4.318s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/pitest2/ros2_ws/install/libHCSR04/share/colcon-core/packages/libHCSR04)
+[4.320s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/pitest2/ros2_ws/src/HCSR04-ros2-wrapper/ultrasonic_driver' with build type 'ament_cmake'
+[4.321s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/pitest2/ros2_ws/src/HCSR04-ros2-wrapper/ultrasonic_driver'
+[4.321s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.322s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.348s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pitest2/ros2_ws/build/bno08x_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/bno08x_driver -- -j4 -l4
+[4.364s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pitest2/ros2_ws/build/bno08x_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pitest2/ros2_ws/build/bno08x_driver
+[4.368s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pitest2/ros2_ws/build/mecanum_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/mecanum_controller -- -j4 -l4
+[4.381s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pitest2/ros2_ws/build/mecanum_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pitest2/ros2_ws/build/mecanum_controller
+[4.411s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pitest2/ros2_ws/build/ultrasonic_driver': CMAKE_PREFIX_PATH=/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/bno08x_driver:/home/pitest2/install/bno08x_driver:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/ultrasonic_driver -- -j4 -l4
+[4.433s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bno08x_driver)
+[4.434s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/bno08x_driver' for CMake module files
+[4.439s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/bno08x_driver' for CMake config files
+[4.440s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pitest2/ros2_ws/build/bno08x_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pitest2/ros2_ws/build/bno08x_driver
+[4.442s] Level 1:colcon.colcon_core.shell:create_environment_hook('bno08x_driver', 'cmake_prefix_path')
+[4.444s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/hook/cmake_prefix_path.ps1'
+[4.446s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/hook/cmake_prefix_path.dsv'
+[4.450s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/hook/cmake_prefix_path.sh'
+[4.453s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/bno08x_driver/lib'
+[4.454s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/bno08x_driver/bin'
+[4.454s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/bno08x_driver/lib/pkgconfig/bno08x_driver.pc'
+[4.455s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/bno08x_driver/lib/python3.10/site-packages'
+[4.457s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/bno08x_driver/bin'
+[4.458s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/package.ps1'
+[4.461s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/package.dsv'
+[4.464s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/package.sh'
+[4.466s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/package.bash'
+[4.468s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/package.zsh'
+[4.470s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/pitest2/ros2_ws/install/bno08x_driver/share/colcon-core/packages/bno08x_driver)
+[4.473s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bno08x_driver)
+[4.475s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/bno08x_driver' for CMake module files
+[4.481s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/bno08x_driver' for CMake config files
+[4.484s] Level 1:colcon.colcon_core.shell:create_environment_hook('bno08x_driver', 'cmake_prefix_path')
+[4.486s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/hook/cmake_prefix_path.ps1'
+[4.493s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/hook/cmake_prefix_path.dsv'
+[4.499s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/hook/cmake_prefix_path.sh'
+[4.506s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/bno08x_driver/lib'
+[4.508s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/bno08x_driver/bin'
+[4.508s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/bno08x_driver/lib/pkgconfig/bno08x_driver.pc'
+[4.510s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/bno08x_driver/lib/python3.10/site-packages'
+[4.512s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/bno08x_driver/bin'
+[4.513s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/package.ps1'
+[4.519s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/package.dsv'
+[4.522s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/package.sh'
+[4.524s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/package.bash'
+[4.527s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/package.zsh'
+[4.529s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/pitest2/ros2_ws/install/bno08x_driver/share/colcon-core/packages/bno08x_driver)
+[4.533s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mecanum_controller)
+[4.534s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/mecanum_controller' for CMake module files
+[4.538s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pitest2/ros2_ws/build/mecanum_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pitest2/ros2_ws/build/mecanum_controller
+[4.541s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/mecanum_controller' for CMake config files
+[4.544s] Level 1:colcon.colcon_core.shell:create_environment_hook('mecanum_controller', 'cmake_prefix_path')
+[4.545s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/hook/cmake_prefix_path.ps1'
+[4.548s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/hook/cmake_prefix_path.dsv'
+[4.550s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/hook/cmake_prefix_path.sh'
+[4.553s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/mecanum_controller/lib'
+[4.554s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/mecanum_controller/bin'
+[4.554s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/mecanum_controller/lib/pkgconfig/mecanum_controller.pc'
+[4.556s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/mecanum_controller/lib/python3.10/site-packages'
+[4.557s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/mecanum_controller/bin'
+[4.559s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/package.ps1'
+[4.562s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/package.dsv'
+[4.565s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/package.sh'
+[4.568s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/package.bash'
+[4.570s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/package.zsh'
+[4.572s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/pitest2/ros2_ws/install/mecanum_controller/share/colcon-core/packages/mecanum_controller)
+[4.575s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mecanum_controller)
+[4.576s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/mecanum_controller' for CMake module files
+[4.581s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/mecanum_controller' for CMake config files
+[4.583s] Level 1:colcon.colcon_core.shell:create_environment_hook('mecanum_controller', 'cmake_prefix_path')
+[4.585s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/hook/cmake_prefix_path.ps1'
+[4.587s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/hook/cmake_prefix_path.dsv'
+[4.589s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/hook/cmake_prefix_path.sh'
+[4.592s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/mecanum_controller/lib'
+[4.592s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/mecanum_controller/bin'
+[4.593s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/mecanum_controller/lib/pkgconfig/mecanum_controller.pc'
+[4.593s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/mecanum_controller/lib/python3.10/site-packages'
+[4.595s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/mecanum_controller/bin'
+[4.596s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/package.ps1'
+[4.599s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/package.dsv'
+[4.602s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/package.sh'
+[4.604s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/package.bash'
+[4.606s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/package.zsh'
+[4.609s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/pitest2/ros2_ws/install/mecanum_controller/share/colcon-core/packages/mecanum_controller)
+[4.780s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pitest2/ros2_ws/build/ultrasonic_driver' returned '0': CMAKE_PREFIX_PATH=/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/bno08x_driver:/home/pitest2/install/bno08x_driver:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/ultrasonic_driver -- -j4 -l4
+[4.793s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pitest2/ros2_ws/build/ultrasonic_driver': CMAKE_PREFIX_PATH=/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/bno08x_driver:/home/pitest2/install/bno08x_driver:/opt/ros/humble /usr/bin/cmake --install /home/pitest2/ros2_ws/build/ultrasonic_driver
+[4.840s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ultrasonic_driver)
+[4.841s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/ultrasonic_driver' for CMake module files
+[4.843s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pitest2/ros2_ws/build/ultrasonic_driver' returned '0': CMAKE_PREFIX_PATH=/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/bno08x_driver:/home/pitest2/install/bno08x_driver:/opt/ros/humble /usr/bin/cmake --install /home/pitest2/ros2_ws/build/ultrasonic_driver
+[4.846s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/ultrasonic_driver' for CMake config files
+[4.849s] Level 1:colcon.colcon_core.shell:create_environment_hook('ultrasonic_driver', 'cmake_prefix_path')
+[4.850s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/hook/cmake_prefix_path.ps1'
+[4.852s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/hook/cmake_prefix_path.dsv'
+[4.854s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/hook/cmake_prefix_path.sh'
+[4.857s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/ultrasonic_driver/lib'
+[4.858s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/ultrasonic_driver/bin'
+[4.858s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/ultrasonic_driver/lib/pkgconfig/ultrasonic_driver.pc'
+[4.859s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/ultrasonic_driver/lib/python3.10/site-packages'
+[4.860s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/ultrasonic_driver/bin'
+[4.862s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/package.ps1'
+[4.864s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/package.dsv'
+[4.867s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/package.sh'
+[4.869s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/package.bash'
+[4.871s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/package.zsh'
+[4.873s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/pitest2/ros2_ws/install/ultrasonic_driver/share/colcon-core/packages/ultrasonic_driver)
+[4.876s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ultrasonic_driver)
+[4.877s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/ultrasonic_driver' for CMake module files
+[4.881s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/ultrasonic_driver' for CMake config files
+[4.884s] Level 1:colcon.colcon_core.shell:create_environment_hook('ultrasonic_driver', 'cmake_prefix_path')
+[4.885s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/hook/cmake_prefix_path.ps1'
+[4.887s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/hook/cmake_prefix_path.dsv'
+[4.889s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/hook/cmake_prefix_path.sh'
+[4.891s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/ultrasonic_driver/lib'
+[4.892s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/ultrasonic_driver/bin'
+[4.892s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/ultrasonic_driver/lib/pkgconfig/ultrasonic_driver.pc'
+[4.893s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/ultrasonic_driver/lib/python3.10/site-packages'
+[4.894s] Level 1:colcon.colcon_core.environment:checking '/home/pitest2/ros2_ws/install/ultrasonic_driver/bin'
+[4.896s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/package.ps1'
+[4.898s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/package.dsv'
+[4.901s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/package.sh'
+[4.903s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/package.bash'
+[4.905s] INFO:colcon.colcon_core.shell:Creating package script '/home/pitest2/ros2_ws/install/ultrasonic_driver/share/ultrasonic_driver/package.zsh'
+[4.908s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/pitest2/ros2_ws/install/ultrasonic_driver/share/colcon-core/packages/ultrasonic_driver)
+[4.910s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[4.911s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[4.912s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[4.913s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[4.915s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[4.916s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/pitest2/ros2_ws/install/local_setup.ps1'
+[4.932s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/pitest2/ros2_ws/install/_local_setup_util_ps1.py'
+[4.944s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/pitest2/ros2_ws/install/setup.ps1'
+[4.958s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/pitest2/ros2_ws/install/local_setup.sh'
+[4.963s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/pitest2/ros2_ws/install/_local_setup_util_sh.py'
+[4.966s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/pitest2/ros2_ws/install/setup.sh'
+[4.974s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/pitest2/ros2_ws/install/local_setup.bash'
+[4.982s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/pitest2/ros2_ws/install/setup.bash'
+[4.990s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/pitest2/ros2_ws/install/local_setup.zsh'
+[4.997s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/pitest2/ros2_ws/install/setup.zsh'

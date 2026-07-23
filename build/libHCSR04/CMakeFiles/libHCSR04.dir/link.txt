@@ -1,0 +1,2 @@
+/usr/bin/ar qc liblibHCSR04.a CMakeFiles/libHCSR04.dir/src/libHCSR04.cpp.o
+/usr/bin/ranlib liblibHCSR04.a

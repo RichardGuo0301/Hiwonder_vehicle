@@ -1,0 +1,20 @@
+/ultrasonic/ultrasonic_driver_node:
+  ros__parameters:
+    minimum_range: 2
+    maximum_range: 100
+    field_of_view: 15.0
+    
+    # note: these are wiringpi IDs, not physical or GPIO
+    # Shared Trigger Pins
+    trigger_g1: 11   # FF, BL, BR
+    trigger_g2: 10   # BB, FR, FL
+    
+    # Group 1 Echoes
+    echo_ff: 16
+    echo_bl: 15
+    echo_br: 31
+    
+    # Group 2 Echoes
+    echo_bb: 30
+    echo_fl: 14
+    echo_fr: 1

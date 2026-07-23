@@ -1,0 +1,11 @@
+[0.072s] Invoking command in '/home/pitest2/ros2_ws/build/ultrasonic_driver': CMAKE_PREFIX_PATH=/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/bno08x_driver:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/ultrasonic_driver -- -j4 -l4
+[0.311s] [35m[1mConsolidate compiler generated dependencies of target ultrasonic_driver_node[0m
+[0.413s] [ 50%] [32mBuilding CXX object CMakeFiles/ultrasonic_driver_node.dir/src/ultrasonic_driver_node.cpp.o[0m
+[10.247s] [01m[K/home/pitest2/ros2_ws/src/HCSR04-ros2-wrapper/ultrasonic_driver/src/ultrasonic_driver_node.cpp:[m[K In member function ‘[01m[Kvoid UltrasonicHCSR04Wrapper::pingAndPublish(const std::unique_ptr<HCSR04>&, rclcpp::Publisher<sensor_msgs::msg::Range_<std::allocator<void> > >::SharedPtr, const string&, long unsigned int)[m[K’:
+[10.248s] [01m[K/home/pitest2/ros2_ws/src/HCSR04-ros2-wrapper/ultrasonic_driver/src/ultrasonic_driver_node.cpp:112:55:[m[K [01;31m[Kerror: [m[K‘[01m[KULTRASONIC[m[K’ is not a member of ‘[01m[Ksensor_msgs::msg::Range[m[K’ {aka ‘[01m[Ksensor_msgs::msg::Range_<std::allocator<void> >[m[K’}
+[10.249s]   112 |         msg.radiation_type = sensor_msgs::msg::Range::[01;31m[KULTRASONIC[m[K;
+[10.249s]       |                                                       [01;31m[K^~~~~~~~~~[m[K
+[13.133s] gmake[2]: *** [CMakeFiles/ultrasonic_driver_node.dir/build.make:76: CMakeFiles/ultrasonic_driver_node.dir/src/ultrasonic_driver_node.cpp.o] Error 1
+[13.133s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/ultrasonic_driver_node.dir/all] Error 2
+[13.134s] gmake: *** [Makefile:146: all] Error 2
+[13.141s] Invoked command in '/home/pitest2/ros2_ws/build/ultrasonic_driver' returned '2': CMAKE_PREFIX_PATH=/home/pitest2/ros2_ws/install/libHCSR04:/home/pitest2/ros2_ws/install/ultrasonic_driver:/home/pitest2/ros2_ws/install/mecanum_controller:/home/pitest2/ros2_ws/install/bno08x_driver:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/ultrasonic_driver -- -j4 -l4

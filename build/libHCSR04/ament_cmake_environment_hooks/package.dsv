@@ -1,0 +1,4 @@
+source;share/libHCSR04/local_setup.bash
+source;share/libHCSR04/local_setup.dsv
+source;share/libHCSR04/local_setup.sh
+source;share/libHCSR04/local_setup.zsh

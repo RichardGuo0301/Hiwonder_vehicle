@@ -1,0 +1,3 @@
+source;share/libHCSR04/environment/ament_prefix_path.sh
+source;share/libHCSR04/environment/library_path.sh
+source;share/libHCSR04/environment/path.sh

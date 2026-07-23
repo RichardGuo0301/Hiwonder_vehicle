@@ -1,0 +1,88 @@
+[0.068s] Invoking command in '/home/pitest2/ros2_ws/build/bno08x_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/pitest2/ros2_ws/src/bno08x-ros2-driver -DCMAKE_INSTALL_PREFIX=/home/pitest2/ros2_ws/install/bno08x_driver
+[0.404s] -- The C compiler identification is GNU 11.4.0
+[0.740s] -- The CXX compiler identification is GNU 11.4.0
+[0.784s] -- Detecting C compiler ABI info
+[1.241s] -- Detecting C compiler ABI info - done
+[1.270s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.278s] -- Detecting C compile features
+[1.279s] -- Detecting C compile features - done
+[1.294s] -- Detecting CXX compiler ABI info
+[1.751s] -- Detecting CXX compiler ABI info - done
+[1.783s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.784s] -- Detecting CXX compile features
+[1.785s] -- Detecting CXX compile features - done
+[1.813s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.770s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.695s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[4.090s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[4.143s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[4.219s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[4.325s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.451s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.768s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[4.793s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[4.940s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[5.031s] -- Looking for pthread.h
+[5.528s] -- Looking for pthread.h - found
+[5.534s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[5.974s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[5.978s] -- Found Threads: TRUE  
+[6.288s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[6.478s] -- Found ament_cmake_gmock: 1.3.14 (/opt/ros/humble/share/ament_cmake_gmock/cmake)
+[6.498s] -- Found ament_cmake_gtest: 1.3.14 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[6.520s] -- Found gmock sources under '/opt/ros/humble/src/gmock_vendor': C++ tests using 'Google Mock' will be built
+[6.547s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[6.917s] -- Configuring done
+[7.130s] -- Generating done
+[7.190s] -- Build files have been written to: /home/pitest2/ros2_ws/build/bno08x_driver
+[7.288s] Invoked command in '/home/pitest2/ros2_ws/build/bno08x_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/pitest2/ros2_ws/src/bno08x-ros2-driver -DCMAKE_INSTALL_PREFIX=/home/pitest2/ros2_ws/install/bno08x_driver
+[7.290s] Invoking command in '/home/pitest2/ros2_ws/build/bno08x_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/bno08x_driver -- -j4 -l4
+[7.705s] [  5%] [32mBuilding C object include/sh2/CMakeFiles/sh2_library.dir/sh2.c.o[0m
+[7.720s] [ 11%] [32mBuilding CXX object gmock/CMakeFiles/gmock.dir/opt/ros/humble/src/gtest_vendor/src/gtest-all.cc.o[0m
+[7.751s] [ 16%] [32mBuilding C object include/sh2/CMakeFiles/sh2_library.dir/sh2_SensorValue.c.o[0m
+[7.760s] [ 22%] [32mBuilding CXX object gmock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o[0m
+[8.277s] [ 27%] [32mBuilding C object include/sh2/CMakeFiles/sh2_library.dir/sh2_util.c.o[0m
+[8.484s] [ 33%] [32mBuilding CXX object gmock/CMakeFiles/gmock.dir/src/gmock-all.cc.o[0m
+[8.535s] [ 38%] [32mBuilding C object include/sh2/CMakeFiles/sh2_library.dir/shtp.c.o[0m
+[9.130s] [ 44%] [32m[1mLinking C static library libsh2_library.a[0m
+[9.653s] [ 44%] Built target sh2_library
+[10.049s] [ 50%] [32mBuilding CXX object CMakeFiles/bno08x_driver.dir/src/bno08x.cpp.o[0m
+[19.467s] [ 55%] [32mBuilding CXX object CMakeFiles/bno08x_driver.dir/src/bno08x_ros.cpp.o[0m
+[30.947s] [ 61%] [32m[1mLinking CXX static library libgmock_main.a[0m
+[31.442s] [ 61%] Built target gmock_main
+[281.610s] [ 66%] [32m[1mLinking CXX static library libgmock.a[0m
+[283.071s] [ 66%] Built target gmock
+[343.705s] [ 72%] [32mBuilding CXX object CMakeFiles/bno08x_driver.dir/src/ros_node.cpp.o[0m
+[370.573s] [ 77%] [32m[1mLinking CXX executable bno08x_driver[0m
+[371.863s] [ 77%] Built target bno08x_driver
+[372.121s] [ 83%] [32mBuilding CXX object CMakeFiles/test_watchdog.dir/test/watchdog_test.cpp.o[0m
+[388.408s] [ 88%] [32m[1mLinking CXX executable test_watchdog[0m
+[389.292s] [ 88%] Built target test_watchdog
+[389.405s] [ 94%] [32mBuilding CXX object CMakeFiles/test_i2c_mock.dir/test/i2c_interface_mock_test.cpp.o[0m
+[400.046s] [100%] [32m[1mLinking CXX executable test_i2c_mock[0m
+[400.903s] [100%] Built target test_i2c_mock
+[400.964s] Invoked command in '/home/pitest2/ros2_ws/build/bno08x_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/bno08x_driver -- -j4 -l4
+[400.980s] Invoking command in '/home/pitest2/ros2_ws/build/bno08x_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pitest2/ros2_ws/build/bno08x_driver
+[401.010s] -- Install configuration: ""
+[401.011s] -- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/lib/bno08x_driver/bno08x_driver
+[401.024s] -- Set runtime path of "/home/pitest2/ros2_ws/install/bno08x_driver/lib/bno08x_driver/bno08x_driver" to ""
+[401.025s] -- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/config
+[401.026s] -- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/config/bno085_i2c.yaml
+[401.028s] -- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/launch
+[401.030s] -- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/launch/bno085_i2c.launch.py
+[401.035s] -- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/ament_index/resource_index/package_run_dependencies/bno08x_driver
+[401.038s] -- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/ament_index/resource_index/parent_prefix_path/bno08x_driver
+[401.041s] -- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/environment/ament_prefix_path.sh
+[401.043s] -- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/environment/ament_prefix_path.dsv
+[401.045s] -- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/environment/path.sh
+[401.047s] -- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/environment/path.dsv
+[401.049s] -- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/local_setup.bash
+[401.051s] -- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/local_setup.sh
+[401.053s] -- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/local_setup.zsh
+[401.055s] -- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/local_setup.dsv
+[401.056s] -- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/package.dsv
+[401.059s] -- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/ament_index/resource_index/packages/bno08x_driver
+[401.062s] -- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/cmake/bno08x_driverConfig.cmake
+[401.063s] -- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/cmake/bno08x_driverConfig-version.cmake
+[401.065s] -- Installing: /home/pitest2/ros2_ws/install/bno08x_driver/share/bno08x_driver/package.xml
+[401.104s] Invoked command in '/home/pitest2/ros2_ws/build/bno08x_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pitest2/ros2_ws/build/bno08x_driver

@@ -1,0 +1,66 @@
+[0.084s] Invoking command in '/home/pitest2/ros2_ws/build/libHCSR04': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/pitest2/ros2_ws/src/HCSR04-ros2-wrapper/libHCSR04 -DCMAKE_INSTALL_PREFIX=/home/pitest2/ros2_ws/install/libHCSR04
+[0.444s] -- The C compiler identification is GNU 11.4.0
+[0.786s] -- The CXX compiler identification is GNU 11.4.0
+[0.814s] -- Detecting C compiler ABI info
+[1.237s] -- Detecting C compiler ABI info - done
+[1.269s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.271s] -- Detecting C compile features
+[1.274s] -- Detecting C compile features - done
+[1.291s] -- Detecting CXX compiler ABI info
+[1.762s] -- Detecting CXX compiler ABI info - done
+[1.806s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.808s] -- Detecting CXX compile features
+[1.811s] -- Detecting CXX compile features - done
+[1.843s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.857s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.695s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.950s] WARNING: Package name "libHCSR04" does not follow the naming conventions. It should start with a lower case letter and only contain lower case letters, digits, underscores, and dashes.
+[4.186s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[4.187s] -- Configured cppcheck include dirs: /home/pitest2/ros2_ws/src/HCSR04-ros2-wrapper/libHCSR04/include
+[4.187s] -- Configured cppcheck exclude dirs and/or files: 
+[4.192s] -- Added test 'lint_cmake' to check CMake code style
+[4.201s] -- Added test 'uncrustify' to check C / C++ code style
+[4.202s] -- Configured uncrustify additional arguments: 
+[4.205s] -- Added test 'xmllint' to check XML markup files
+[4.231s] -- Configuring done
+[4.299s] -- Generating done
+[4.318s] -- Build files have been written to: /home/pitest2/ros2_ws/build/libHCSR04
+[4.345s] Invoked command in '/home/pitest2/ros2_ws/build/libHCSR04' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/pitest2/ros2_ws/src/HCSR04-ros2-wrapper/libHCSR04 -DCMAKE_INSTALL_PREFIX=/home/pitest2/ros2_ws/install/libHCSR04
+[4.346s] Invoking command in '/home/pitest2/ros2_ws/build/libHCSR04': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/libHCSR04 -- -j4 -l4
+[4.555s] [ 50%] [32mBuilding CXX object CMakeFiles/libHCSR04.dir/src/libHCSR04.cpp.o[0m
+[5.677s] [01m[K/home/pitest2/ros2_ws/src/HCSR04-ros2-wrapper/libHCSR04/src/libHCSR04.cpp:[m[K In member function ‘[01m[Kdouble HCSR04::distance(int)[m[K’:
+[5.678s] [01m[K/home/pitest2/ros2_ws/src/HCSR04-ros2-wrapper/libHCSR04/src/libHCSR04.cpp:25:5:[m[K [01;35m[Kwarning: [m[Kthis ‘[01m[Kwhile[m[K’ clause does not guard... [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmisleading-indentation-Wmisleading-indentation]8;;[m[K]
+[5.679s]    25 |     [01;35m[Kwhile[m[K (digitalRead(echo) == LOW && micros()-now<timeout);
+[5.679s]       |     [01;35m[K^~~~~[m[K
+[5.680s] [01m[K/home/pitest2/ros2_ws/src/HCSR04-ros2-wrapper/libHCSR04/src/libHCSR04.cpp:26:9:[m[K [01;36m[Knote: [m[K...this statement, but the latter is misleadingly indented as if it were guarded by the ‘[01m[Kwhile[m[K’
+[5.681s]    26 |         [01;36m[KrecordPulseLength[m[K();
+[5.682s]       |         [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[5.943s] [100%] [32m[1mLinking CXX static library liblibHCSR04.a[0m
+[6.151s] [100%] Built target libHCSR04
+[6.197s] Invoked command in '/home/pitest2/ros2_ws/build/libHCSR04' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/libHCSR04 -- -j4 -l4
+[6.236s] Invoking command in '/home/pitest2/ros2_ws/build/libHCSR04': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pitest2/ros2_ws/build/libHCSR04
+[6.270s] -- Install configuration: ""
+[6.270s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/environment/library_path.sh
+[6.272s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/environment/library_path.dsv
+[6.273s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/include/libHCSR04
+[6.274s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/include/libHCSR04/libHCSR04.h
+[6.276s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/lib/liblibHCSR04.a
+[6.277s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/ament_index/resource_index/package_run_dependencies/libHCSR04
+[6.280s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/ament_index/resource_index/parent_prefix_path/libHCSR04
+[6.280s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/environment/ament_prefix_path.sh
+[6.282s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/environment/ament_prefix_path.dsv
+[6.283s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/environment/path.sh
+[6.284s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/environment/path.dsv
+[6.286s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/local_setup.bash
+[6.287s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/local_setup.sh
+[6.288s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/local_setup.zsh
+[6.290s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/local_setup.dsv
+[6.291s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/package.dsv
+[6.293s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/ament_index/resource_index/packages/libHCSR04
+[6.294s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/cmake/libHCSR04Export.cmake
+[6.296s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/cmake/libHCSR04Export-noconfig.cmake
+[6.297s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/cmake/ament_cmake_export_targets-extras.cmake
+[6.298s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/cmake/libHCSR04Config.cmake
+[6.299s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/cmake/libHCSR04Config-version.cmake
+[6.301s] -- Installing: /home/pitest2/ros2_ws/install/libHCSR04/share/libHCSR04/package.xml
+[6.319s] Invoked command in '/home/pitest2/ros2_ws/build/libHCSR04' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pitest2/ros2_ws/build/libHCSR04

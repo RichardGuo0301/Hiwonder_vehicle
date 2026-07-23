@@ -1,0 +1,28 @@
+from launch import LaunchDescription
+from launch_ros.actions import Node
+from ament_index_python.packages import get_package_share_directory
+import os
+
+def generate_launch_description():
+    config = os.path.join(
+        get_package_share_directory('bno08x_driver'), 
+        'config',
+        'bno085_i2c.yaml'
+    )
+
+    return LaunchDescription([
+        Node(
+            package='bno08x_driver',  
+            executable='bno08x_driver',  
+            name='bno08x_driver',
+            output='screen',
+            parameters=[config]
+        ),
+
+        Node(
+            package='tf2_ros',
+            executable='static_transform_publisher',
+            name='imu_static_transform',
+            arguments=['0', '0', '0', '3.14159', '0', '0', 'base_link', 'bno085']
+        )
+    ])

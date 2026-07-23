@@ -1,0 +1,54 @@
+[0.184s] Invoking command in '/home/pitest2/ros2_ws/build/mecanum_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/mecanum_controller -- -j4 -l4
+[0.501s] gmake: Warning: File 'Makefile' has modification time 408 s in the future
+[0.886s] gmake[1]: Warning: File 'CMakeFiles/Makefile2' has modification time 407 s in the future
+[0.932s] gmake[2]: Warning: File 'CMakeFiles/wheel_encoder_node.dir/flags.make' has modification time 153 s in the future
+[0.935s] gmake[2]: Warning: File 'CMakeFiles/mecanum_motor_node.dir/flags.make' has modification time 153 s in the future
+[0.940s] gmake[2]: Warning: File 'CMakeFiles/unified_mecanum_controller.dir/flags.make' has modification time 153 s in the future
+[0.959s] gmake[2]: Warning: File 'CMakeFiles/distance_cmd_controller.dir/flags.make' has modification time 188 s in the future
+[1.024s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.029s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.042s] gmake[2]: Warning: File 'CMakeFiles/wheel_encoder_node.dir/flags.make' has modification time 153 s in the future
+[1.047s] gmake[2]: Warning: File 'CMakeFiles/mecanum_motor_node.dir/flags.make' has modification time 153 s in the future
+[1.054s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.067s] [35m[1mConsolidate compiler generated dependencies of target unified_mecanum_controller[0m
+[1.072s] gmake[2]: Warning: File 'CMakeFiles/distance_cmd_controller.dir/flags.make' has modification time 188 s in the future
+[1.110s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.129s] gmake[2]: Warning: File 'CMakeFiles/unified_mecanum_controller.dir/flags.make' has modification time 153 s in the future
+[1.320s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.342s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.345s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.347s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.351s] [ 25%] Built target mecanum_motor_node
+[1.420s] [ 50%] Built target distance_cmd_controller
+[1.425s] [ 75%] Built target wheel_encoder_node
+[1.433s] [100%] Built target unified_mecanum_controller
+[1.437s] gmake[1]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.474s] gmake: warning:  Clock skew detected.  Your build may be incomplete.
+[1.484s] Invoked command in '/home/pitest2/ros2_ws/build/mecanum_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pitest2/ros2_ws/build/mecanum_controller -- -j4 -l4
+[1.501s] Invoking command in '/home/pitest2/ros2_ws/build/mecanum_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pitest2/ros2_ws/build/mecanum_controller
+[1.529s] -- Install configuration: ""
+[1.538s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/lib/mecanum_controller/unified_mecanum_controller
+[1.551s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/lib/mecanum_controller/mecanum_motor_node
+[1.570s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/lib/mecanum_controller/wheel_encoder_node
+[1.581s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/lib/mecanum_controller/distance_cmd_controller
+[1.582s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/config
+[1.583s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/config/ekf.yaml
+[1.584s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/launch
+[1.586s] -- Installing: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/launch/robot.launch.py
+[1.587s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/launch/ekf.launch.py
+[1.588s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/ament_index/resource_index/package_run_dependencies/mecanum_controller
+[1.589s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/ament_index/resource_index/parent_prefix_path/mecanum_controller
+[1.590s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/environment/ament_prefix_path.sh
+[1.590s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/environment/ament_prefix_path.dsv
+[1.591s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/environment/path.sh
+[1.593s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/environment/path.dsv
+[1.593s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/local_setup.bash
+[1.594s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/local_setup.sh
+[1.595s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/local_setup.zsh
+[1.596s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/local_setup.dsv
+[1.599s] -- Installing: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/package.dsv
+[1.600s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/ament_index/resource_index/packages/mecanum_controller
+[1.601s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/cmake/mecanum_controllerConfig.cmake
+[1.601s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/cmake/mecanum_controllerConfig-version.cmake
+[1.601s] -- Up-to-date: /home/pitest2/ros2_ws/install/mecanum_controller/share/mecanum_controller/package.xml
+[1.765s] Invoked command in '/home/pitest2/ros2_ws/build/mecanum_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pitest2/ros2_ws/build/mecanum_controller

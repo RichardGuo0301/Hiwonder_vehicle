@@ -1,0 +1,106 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-69f03d2dbcdbe5c93eef.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "mecanum_controller",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "distance_cmd_controller::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-distance_cmd_controller-6b1e772c739f096e3753.json",
+					"name" : "distance_cmd_controller",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mecanum_controller_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mecanum_controller_uninstall-c89b5e84ef80ccc65f2b.json",
+					"name" : "mecanum_controller_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mecanum_motor_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mecanum_motor_node-eede51f95a06a9a89e4a.json",
+					"name" : "mecanum_motor_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "unified_mecanum_controller::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-unified_mecanum_controller-82de35fcd19a406d1a93.json",
+					"name" : "unified_mecanum_controller",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-6b1004c746213df1d40a.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "wheel_encoder_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-wheel_encoder_node-0d988b2112ca3871fd3f.json",
+					"name" : "wheel_encoder_node",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/pitest2/ros2_ws/build/mecanum_controller",
+		"source" : "/home/pitest2/ros2_ws/src/mecanum_controller"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}
